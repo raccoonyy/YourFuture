@@ -1,0 +1,259 @@
+{
+  "asOf": "2026-09-30",
+  "retrievedAt": "2026-11-30",
+  "defaultPeriod": {
+    "from": 2016,
+    "to": 2025
+  },
+  "annualizedReturn": {
+    "from": 1988,
+    "to": 2025,
+    "percent": 8.04
+  },
+  "sources": {
+    "assets": "https://fund.nps.or.kr/oprtprcn/cmtnprcn/getOHED0001M0.do?menuId=MN24000482",
+    "income": "https://fund.nps.or.kr/oprtprcn/oprtotcm/getOHED0010M0.do?menuId=MN24000623"
+  },
+  "notes": [
+    "각 연도 말 기준이며, 2026년은 9월 말 잠정치입니다.",
+    "누적 운용수익금은 1988년부터 해당 연도까지의 공시 연간 수익금 합계입니다.",
+    "보험료 등 순유입은 기금 적립금에서 누적 운용수익금을 뺀 차액이며, 원자료 반올림에 따른 단수차이가 있습니다.",
+    "1999년 이전 적립금은 매입가, 2000년 이후는 시가 기준이며 대체자산 공정가치평가는 2009년부터 반영됐습니다."
+  ],
+  "years": [
+    {
+      "year": 1988,
+      "assetsTrillion": 0.5,
+      "incomeBillion": 27,
+      "returnPercent": 11.98
+    },
+    {
+      "year": 1989,
+      "assetsTrillion": 1.2,
+      "incomeBillion": 109,
+      "returnPercent": 12.79
+    },
+    {
+      "year": 1990,
+      "assetsTrillion": 2.2,
+      "incomeBillion": 214,
+      "returnPercent": 12.55
+    },
+    {
+      "year": 1991,
+      "assetsTrillion": 3.4,
+      "incomeBillion": 348,
+      "returnPercent": 12.76
+    },
+    {
+      "year": 1992,
+      "assetsTrillion": 4.8,
+      "incomeBillion": 507,
+      "returnPercent": 12.68
+    },
+    {
+      "year": 1993,
+      "assetsTrillion": 7.7,
+      "incomeBillion": 725,
+      "returnPercent": 11.99
+    },
+    {
+      "year": 1994,
+      "assetsTrillion": 11.5,
+      "incomeBillion": 1142,
+      "returnPercent": 12.12
+    },
+    {
+      "year": 1995,
+      "assetsTrillion": 16.1,
+      "incomeBillion": 1577,
+      "returnPercent": 11.81
+    },
+    {
+      "year": 1996,
+      "assetsTrillion": 21.9,
+      "incomeBillion": 1974,
+      "returnPercent": 10.55
+    },
+    {
+      "year": 1997,
+      "assetsTrillion": 28.5,
+      "incomeBillion": 2187,
+      "returnPercent": 8.84
+    },
+    {
+      "year": 1998,
+      "assetsTrillion": 37.7,
+      "incomeBillion": 4636,
+      "returnPercent": 14.41
+    },
+    {
+      "year": 1999,
+      "assetsTrillion": 47.2,
+      "incomeBillion": 5324,
+      "returnPercent": 12.8
+    },
+    {
+      "year": 2000,
+      "assetsTrillion": 61.6,
+      "incomeBillion": 3206,
+      "returnPercent": 5.87
+    },
+    {
+      "year": 2001,
+      "assetsTrillion": 78.1,
+      "incomeBillion": 6069,
+      "returnPercent": 9.01
+    },
+    {
+      "year": 2002,
+      "assetsTrillion": 96.3,
+      "incomeBillion": 6498,
+      "returnPercent": 7.67
+    },
+    {
+      "year": 2003,
+      "assetsTrillion": 116.7,
+      "incomeBillion": 7204,
+      "returnPercent": 7.03
+    },
+    {
+      "year": 2004,
+      "assetsTrillion": 141.0,
+      "incomeBillion": 10311,
+      "returnPercent": 8.28
+    },
+    {
+      "year": 2005,
+      "assetsTrillion": 163.9,
+      "incomeBillion": 8256,
+      "returnPercent": 5.63
+    },
+    {
+      "year": 2006,
+      "assetsTrillion": 189.6,
+      "incomeBillion": 10129,
+      "returnPercent": 5.77
+    },
+    {
+      "year": 2007,
+      "assetsTrillion": 219.5,
+      "incomeBillion": 13719,
+      "returnPercent": 6.79
+    },
+    {
+      "year": 2008,
+      "assetsTrillion": 235.4,
+      "incomeBillion": -419,
+      "returnPercent": -0.18
+    },
+    {
+      "year": 2009,
+      "assetsTrillion": 277.6,
+      "incomeBillion": 26246,
+      "returnPercent": 10.39
+    },
+    {
+      "year": 2010,
+      "assetsTrillion": 324.0,
+      "incomeBillion": 30106,
+      "returnPercent": 10.37
+    },
+    {
+      "year": 2011,
+      "assetsTrillion": 348.9,
+      "incomeBillion": 7672,
+      "returnPercent": 2.31
+    },
+    {
+      "year": 2012,
+      "assetsTrillion": 392.0,
+      "incomeBillion": 24992,
+      "returnPercent": 6.99
+    },
+    {
+      "year": 2013,
+      "assetsTrillion": 427.0,
+      "incomeBillion": 16651,
+      "returnPercent": 4.19
+    },
+    {
+      "year": 2014,
+      "assetsTrillion": 469.8,
+      "incomeBillion": 23033,
+      "returnPercent": 5.25
+    },
+    {
+      "year": 2015,
+      "assetsTrillion": 512.3,
+      "incomeBillion": 21741,
+      "returnPercent": 4.57
+    },
+    {
+      "year": 2016,
+      "assetsTrillion": 558.3,
+      "incomeBillion": 24544,
+      "returnPercent": 4.75
+    },
+    {
+      "year": 2017,
+      "assetsTrillion": 621.6,
+      "incomeBillion": 41194,
+      "returnPercent": 7.26
+    },
+    {
+      "year": 2018,
+      "assetsTrillion": 638.8,
+      "incomeBillion": -5867,
+      "returnPercent": -0.92
+    },
+    {
+      "year": 2019,
+      "assetsTrillion": 736.7,
+      "incomeBillion": 73425,
+      "returnPercent": 11.31
+    },
+    {
+      "year": 2020,
+      "assetsTrillion": 833.7,
+      "incomeBillion": 72144,
+      "returnPercent": 9.7
+    },
+    {
+      "year": 2021,
+      "assetsTrillion": 948.7,
+      "incomeBillion": 91214,
+      "returnPercent": 10.77
+    },
+    {
+      "year": 2022,
+      "assetsTrillion": 890.5,
+      "incomeBillion": -79552,
+      "returnPercent": -8.22
+    },
+    {
+      "year": 2023,
+      "assetsTrillion": 1035.8,
+      "incomeBillion": 126715,
+      "returnPercent": 13.59
+    },
+    {
+      "year": 2024,
+      "assetsTrillion": 1212.9,
+      "incomeBillion": 159712,
+      "returnPercent": 15.0
+    },
+    {
+      "year": 2025,
+      "assetsTrillion": 1458.0,
+      "incomeBillion": 231634,
+      "returnPercent": 18.82
+    },
+    {
+      "year": 2026,
+      "assetsTrillion": 1663.7,
+      "incomeBillion": 196607,
+      "returnPercent": 13.28
+    }
+  ]
+}
