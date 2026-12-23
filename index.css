@@ -31,6 +31,30 @@ details[open] .details-arrow {transform:rotate(180deg)}
 #nps-table-container td,.reading #fund-data-table td {padding-inline:var(--space-sm)}
 .reading #distribution-canvas {display:block;width:100%}
 .reading #distribution-chart-section .bg-surface-container-low {background:var(--color-paper);border:0;padding:0}
+.breakeven-layout {
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:var(--space-lg) var(--space-xl); align-items:center;
+}
+.work .breakeven-title {font:600 var(--text-sm)/1.5 var(--font-body);color:var(--color-muted);letter-spacing:0;margin-bottom:var(--space-sm)}
+.breakeven-copy {font-size:var(--text-lg);line-height:1.65;letter-spacing:-.025em;text-wrap:pretty}
+.breakeven-profile,.breakeven-answer {display:block}
+.breakeven-profile {font-weight:600}
+.breakeven-copy strong {color:var(--color-deep);white-space:nowrap}
+.breakeven-answer {margin-top:var(--space-sm);text-wrap:balance}
+.breakeven-answer strong {font-size:var(--text-xl)}
+.breakeven-answer strong span {margin-inline-end:var(--space-2xs);font:400 clamp(2.5rem,4vw,3.5rem)/1.15 var(--font-display);letter-spacing:-.045em}
+.breakeven-note {margin-top:var(--space-md);font-size:var(--text-sm);color:var(--color-muted)}
+.breakeven-explanation {grid-column:1/-1;border-top:1px solid var(--color-rule);padding-top:var(--space-md)}
+.breakeven-bars > div {display:grid;grid-template-columns:6.5rem minmax(0,1fr) 3.5rem;align-items:center;gap:var(--space-xs)}
+.breakeven-bars span {font-size:var(--text-sm)}
+@media (max-width:58rem) {
+  .breakeven-layout {grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:36rem) {
+  .breakeven-copy {font-size:var(--text-md)}
+  .breakeven-answer strong {font-size:var(--text-lg)}
+  .breakeven-bars > div {grid-template-columns:5.5rem minmax(0,1fr) 3rem}
+}
 #result-section .result-heading {gap:var(--space-md);margin-bottom:var(--space-box)}
 #result-section #hero-message {text-wrap:pretty}
 #result-section #return-multiplier {vertical-align:baseline}
