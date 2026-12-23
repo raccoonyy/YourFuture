@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>자료 갱신 현황 · Your Future</title>
-  <meta name="description" content="연금 계산기에 반영한 펀드 공시와 임금 통계의 변경 내역을 확인하세요.">
+  <title>업데이트 내역 · Your Future</title>
+  <meta name="description" content="연금 계산기와 가이드의 변경 내역을 최신순으로 확인하고, 펀드 공시와 임금 통계를 비교해 보세요.">
   <link rel="canonical" href="https://yourfuture.raccoony.dev/update.html">
   <meta property="og:site_name" content="Your Future">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="자료 갱신 현황 · Your Future">
-  <meta property="og:description" content="연금 계산기에 반영한 펀드 공시와 임금 통계의 변경 내역을 확인하세요.">
+  <meta property="og:title" content="업데이트 내역 · Your Future">
+  <meta property="og:description" content="연금 계산기와 가이드의 변경 내역을 최신순으로 확인하고, 펀드 공시와 임금 통계를 비교해 보세요.">
   <meta property="og:image" content="https://yourfuture.raccoony.dev/docs/preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://yourfuture.raccoony.dev/update.html">
   <meta property="og:locale" content="ko_KR">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="자료 갱신 현황 · Your Future">
-  <meta name="twitter:description" content="연금 계산기에 반영한 펀드 공시와 임금 통계의 변경 내역을 확인하세요.">
+  <meta name="twitter:title" content="업데이트 내역 · Your Future">
+  <meta name="twitter:description" content="연금 계산기와 가이드의 변경 내역을 최신순으로 확인하고, 펀드 공시와 임금 통계를 비교해 보세요.">
   <meta name="twitter:image" content="https://yourfuture.raccoony.dev/docs/preview.png">
   <link rel="stylesheet" href="./assets/fonts.css">
   <link rel="stylesheet" href="./utilities.css">
@@ -32,76 +32,149 @@
 <main class="work">
   <div class="changes">
     <div class="change-title">
-      <h1>자료 갱신 현황</h1>
-      <p>최종 업데이트 날짜 <time datetime="2026-12-23">2026. 12. 23.</time></p>
+      <h1>업데이트 내역</h1>
+      <a href="#first-release">최초 등록 보기 <span aria-hidden="true">↓</span></a>
     </div>
 
-    <section class="change" aria-labelledby="fund-title">
-      <div class="change-topic">
-        <h2 id="fund-title">연금저축펀드와 ETF</h2>
-        <p class="applied">계산에 반영</p>
-      </div>
-      <table class="comparison" aria-label="펀드와 ETF 공시 및 비교 상품 수">
-        <thead><tr><th scope="col">상품 수</th><th scope="col">2025년 3분기</th><th scope="col">2026년 3분기</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">전체 공시</th><td>2,003개</td><td><strong>2,989</strong>개</td></tr>
-          <tr><th scope="row">비교 대상</th><td>1,295개</td><td><strong>2,322</strong>개</td></tr>
-        </tbody>
-      </table>
-      <p class="change-note">나이와 연봉에 따라 세후 총수령액 순위가 달라집니다.<br>공시 수익률에서 총보수·비용비율(TER)을 다시 빼지 않습니다.</p>
-      <details>
-        <summary>상품 선정 기준과 원자료</summary>
-        <div class="change-detail">
-          <p>국민연금을 포함해 2,323개를 비교합니다. 판매 중인 상품의 연평균 수익률을 10년, 7년, 5년, 3년 순으로 살펴 처음 양수가 나온 기간을 택합니다. 연 30%를 넘으면 제외합니다.</p>
-          <p>10년 수익률을 적용한 상품은 783개, 7년은 817개, 5년은 356개, 3년은 366개입니다. 제외한 667개 중 판매 중단은 3개, 3년 이상 수익률 미공시는 510개, 양수 수익률이 없는 상품은 60개, 연 30% 초과는 94개입니다.</p>
-          <p>손실이 난 기간을 건너뛰고 과거 수익률이 계속된다고 가정해 실제보다 높게 나올 수 있습니다. 펀드 공시 수익률은 수정기준가 기준입니다. 대표 개인연금 3종의 가정과 수수료율은 그대로입니다.</p>
-          <div class="change-links"><a href="https://www.fss.or.kr/fss/lifeplan/goodsCmpr/list4.do?menuNo=201274&amp;paramClassCd=3&amp;criteriaYear=2026&amp;criteriaQuarter=3">금융감독원 비교공시</a><a download href="./data/fss-2026Q3.xlsx">원본 엑셀 (.xlsx)</a><a download href="./data/100lifeplan_fund.csv">전체 공시 (.csv)</a></div>
+    <ol class="history" role="list" aria-label="최신순 업데이트 내역">
+      <li class="latest">
+        <p class="latest-date">최종 업데이트 날짜 <time datetime="2026-12-23">2026. 12. 23.</time></p>
+        <div class="release">
+          <h2>펀드 비교 대상 확대와 계산기 개편</h2>
+          <p>2026년 3분기 공시를 반영해 비교 상품을 <strong>1,295개에서 2,322개</strong>로 늘렸습니다. 계산기에서 연금을 받기까지 남은 기간을 보여주고, 2024년 임금 통계는 참고용으로 제공합니다.</p>
+          <details class="change">
+            <summary>
+              <span>연금저축펀드와 ETF</span>
+              <span class="status applied">계산에 반영</span>
+            </summary>
+            <div class="change-detail">
+              <table class="comparison" aria-label="펀드와 ETF 공시 및 비교 상품 수">
+                <thead><tr><th scope="col">상품 수</th><th scope="col">2025년 3분기</th><th scope="col">2026년 3분기</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">전체 공시</th><td>2,003개</td><td><strong>2,989</strong>개</td></tr>
+                  <tr><th scope="row">비교 대상</th><td>1,295개</td><td><strong>2,322</strong>개</td></tr>
+                </tbody>
+              </table>
+              <p class="change-note">나이와 연봉에 따라 세후 총수령액 순위가 달라집니다.<br>공시 수익률에서 총보수·비용비율(TER)을 다시 빼지 않습니다.</p>
+              <p>국민연금을 포함해 2,323개를 비교합니다. 판매 중인 상품의 연평균 수익률을 10년, 7년, 5년, 3년 순으로 살펴 처음 양수가 나온 기간을 택합니다. 연 30%를 넘으면 제외합니다.</p>
+              <p>10년 수익률을 적용한 상품은 783개, 7년은 817개, 5년은 356개, 3년은 366개입니다. 제외한 667개 중 판매 중단은 3개, 3년 이상 수익률 미공시는 510개, 양수 수익률이 없는 상품은 60개, 연 30% 초과는 94개입니다.</p>
+              <p>손실이 난 기간을 건너뛰고 과거 수익률이 계속된다고 가정해 실제보다 높게 나올 수 있습니다. 펀드 공시 수익률은 수정기준가 기준입니다. 대표 개인연금 3종의 가정과 수수료율은 그대로입니다.</p>
+              <div class="change-links"><a href="https://www.fss.or.kr/fss/lifeplan/goodsCmpr/list4.do?menuNo=201274&amp;paramClassCd=3&amp;criteriaYear=2026&amp;criteriaQuarter=3">금융감독원 비교공시</a><a download href="./data/fss-2026Q3.xlsx">원본 엑셀 (.xlsx)</a><a download href="./data/100lifeplan_fund.csv">전체 공시 (.csv)</a></div>
+            </div>
+          </details>
+          <details class="change">
+            <summary>
+              <span>임금 통계</span>
+              <span class="status">계산에 미반영</span>
+            </summary>
+            <div class="change-detail">
+              <table class="comparison" aria-label="임금근로자 중위소득과 중견기업 대졸 신입사원 초임">
+                <thead><tr><th scope="col">소득 기준</th><th scope="col">2023년</th><th scope="col">2024년</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">임금근로자 월 중위소득</th><td>278만 원</td><td><strong>288</strong>만 원</td></tr>
+                  <tr id="hire"><th scope="row">중견기업 대졸 신입사원 초임</th><td>3,746만 원</td><td><strong>3,941</strong>만 원</td></tr>
+                </tbody>
+              </table>
+              <p>계산기는 2019~2023년의 연령별 증감률 평균을 사용합니다. 2020~2024년 평균을 쓰면 30~34세의 연간 증가율은 3.48%에서 3.12%로 낮아집니다.</p>
+              <div class="scroll" tabindex="0" role="region" aria-label="연령별 월 중위소득과 증감률"><table><caption>연령별 월 중위소득과 평균 증감률</caption>
+                <thead><tr><th scope="col">연령대</th><th scope="col">2023년<br>만 원</th><th scope="col">2024년<br>만 원</th><th scope="col">2024년<br>증감률</th><th scope="col">2019~2023<br>평균 증감률</th><th scope="col">2020~2024<br>평균 증감률</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">전체</th><td>278</td><td class="num">288</td><td>3.6%</td><td>4.82%</td><td>4.28%</td></tr>
+                  <tr><th scope="row">19세 이하</th><td>62</td><td class="num">62</td><td>-1.3%</td><td>4.82%</td><td>3.72%</td></tr>
+                  <tr><th scope="row">20~24세</th><td>207</td><td class="num">210</td><td>1.7%</td><td>5.36%</td><td>3.30%</td></tr>
+                  <tr><th scope="row">25~29세</th><td>275</td><td class="num">284</td><td>3.3%</td><td>4.52%</td><td>3.74%</td></tr>
+                  <tr><th scope="row">30~34세</th><td>323</td><td class="num">333</td><td>2.9%</td><td>3.48%</td><td>3.12%</td></tr>
+                  <tr><th scope="row">35~39세</th><td>362</td><td class="num">372</td><td>2.7%</td><td>3.70%</td><td>3.22%</td></tr>
+                  <tr><th scope="row">40~44세</th><td>377</td><td class="num">389</td><td>3.3%</td><td>4.80%</td><td>4.18%</td></tr>
+                  <tr><th scope="row">45~49세</th><td>350</td><td class="num">368</td><td>5.1%</td><td>6.00%</td><td>5.62%</td></tr>
+                  <tr><th scope="row">50~54세</th><td>310</td><td class="num">324</td><td>4.6%</td><td>5.60%</td><td>5.34%</td></tr>
+                  <tr><th scope="row">55~59세</th><td>275</td><td class="num">287</td><td>4.5%</td><td>6.10%</td><td>5.50%</td></tr>
+                  <tr><th scope="row">60~64세</th><td>220</td><td class="num">230</td><td>4.4%</td><td>5.52%</td><td>4.54%</td></tr>
+                  <tr><th scope="row">65~69세</th><td>194</td><td class="num">200</td><td>3.0%</td><td>5.48%</td><td>4.94%</td></tr>
+                  <tr><th scope="row">70세 이상</th><td>80</td><td class="num">90</td><td>12.6%</td><td>자료 없음</td><td>8.84%</td></tr>
+                </tbody>
+              </table></div>
+              <p>12월 기준 금액은 만 원 단위로 반올림해 KOSIS의 전년 대비 증감률과 차이가 날 수 있습니다. 5년 평균은 각 연도 증감률의 산술평균입니다. 연령대별 소득 변화와 개인의 연봉 인상률은 다를 수 있습니다.</p>
+              <div class="change-links"><a href="https://kosis.kr/statHtml/statHtml.do?orgId=101&amp;tblId=DT_1EP_2010">국가통계포털 연령별 소득</a><a href="https://mods.go.kr/boardDownload.es?bid=11113&amp;list_no=443648&amp;seq=1#page=29">국가데이터처 통계표 7</a><a href="./data/aged_compensation_2020-2024.csv" download>연령별 소득 (.csv)</a><a href="./data/wages-by-age-2024.csv" download>월 소득 비교 (.csv)</a></div>
+              <p>산업통상부 중견기업 기본통계의 전체 기업 유형 기준으로 대졸 신입사원의 평균 초임은 전년보다 195만 원 올랐습니다. 계산기의 2024년 추정치 3,846만 원보다 95만 원 높습니다.</p>
+              <p>현재 30세라면 입력한 연봉이 5,000만 원이어도 첫해는 2026년 추정치 4,055만 원으로 계산됩니다.</p>
+              <div class="change-links"><a href="https://kosis.kr/statHtml/statHtml.do?orgId=115&amp;tblId=DT_14217M_241">국가통계포털 신입 평균 초임</a><a href="./data/new-hire-2024.csv" download>초임 비교 (.csv)</a></div>
+            </div>
+          </details>
         </div>
-      </details>
-    </section>
-
-    <section class="change" aria-labelledby="income-title">
-      <div class="change-topic">
-        <h2 id="income-title">임금 통계</h2>
-        <p>계산에 미반영</p>
-      </div>
-      <table class="comparison" aria-label="임금근로자 중위소득과 중견기업 대졸 신입사원 초임">
-        <thead><tr><th scope="col">소득 기준</th><th scope="col">2023년</th><th scope="col">2024년</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">임금근로자 월 중위소득</th><td>278만 원</td><td><strong>288</strong>만 원</td></tr>
-          <tr id="hire"><th scope="row">중견기업 대졸 신입사원 초임</th><td>3,746만 원</td><td><strong>3,941</strong>만 원</td></tr>
-        </tbody>
-      </table>
-      <details>
-        <summary>연령별 소득표와 원자료</summary>
-        <div class="change-detail">
-          <p>계산기는 2019~2023년의 연령별 증감률 평균을 사용합니다. 2020~2024년 평균을 쓰면 30~34세의 연간 증가율은 3.48%에서 3.12%로 낮아집니다.</p>
-          <div class="scroll" tabindex="0" role="region" aria-label="연령별 월 중위소득과 증감률"><table><caption>연령별 월 중위소득과 평균 증감률</caption>
-            <thead><tr><th scope="col">연령대</th><th scope="col">2023년<br>만 원</th><th scope="col">2024년<br>만 원</th><th scope="col">2024년<br>증감률</th><th scope="col">2019~2023<br>평균 증감률</th><th scope="col">2020~2024<br>평균 증감률</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">전체</th><td>278</td><td class="num">288</td><td>3.6%</td><td>4.82%</td><td>4.28%</td></tr>
-              <tr><th scope="row">19세 이하</th><td>62</td><td class="num">62</td><td>-1.3%</td><td>4.82%</td><td>3.72%</td></tr>
-              <tr><th scope="row">20~24세</th><td>207</td><td class="num">210</td><td>1.7%</td><td>5.36%</td><td>3.30%</td></tr>
-              <tr><th scope="row">25~29세</th><td>275</td><td class="num">284</td><td>3.3%</td><td>4.52%</td><td>3.74%</td></tr>
-              <tr><th scope="row">30~34세</th><td>323</td><td class="num">333</td><td>2.9%</td><td>3.48%</td><td>3.12%</td></tr>
-              <tr><th scope="row">35~39세</th><td>362</td><td class="num">372</td><td>2.7%</td><td>3.70%</td><td>3.22%</td></tr>
-              <tr><th scope="row">40~44세</th><td>377</td><td class="num">389</td><td>3.3%</td><td>4.80%</td><td>4.18%</td></tr>
-              <tr><th scope="row">45~49세</th><td>350</td><td class="num">368</td><td>5.1%</td><td>6.00%</td><td>5.62%</td></tr>
-              <tr><th scope="row">50~54세</th><td>310</td><td class="num">324</td><td>4.6%</td><td>5.60%</td><td>5.34%</td></tr>
-              <tr><th scope="row">55~59세</th><td>275</td><td class="num">287</td><td>4.5%</td><td>6.10%</td><td>5.50%</td></tr>
-              <tr><th scope="row">60~64세</th><td>220</td><td class="num">230</td><td>4.4%</td><td>5.52%</td><td>4.54%</td></tr>
-              <tr><th scope="row">65~69세</th><td>194</td><td class="num">200</td><td>3.0%</td><td>5.48%</td><td>4.94%</td></tr>
-              <tr><th scope="row">70세 이상</th><td>80</td><td class="num">90</td><td>12.6%</td><td>자료 없음</td><td>8.84%</td></tr>
-            </tbody>
-          </table></div>
-          <p>12월 기준 금액은 만 원 단위로 반올림해 KOSIS의 전년 대비 증감률과 차이가 날 수 있습니다. 5년 평균은 각 연도 증감률의 산술평균입니다. 연령대별 소득 변화와 개인의 연봉 인상률은 다를 수 있습니다.</p>
-          <div class="change-links"><a href="https://kosis.kr/statHtml/statHtml.do?orgId=101&amp;tblId=DT_1EP_2010">국가통계포털 연령별 소득</a><a href="https://mods.go.kr/boardDownload.es?bid=11113&amp;list_no=443648&amp;seq=1#page=29">국가데이터처 통계표 7</a><a href="./data/aged_compensation_2020-2024.csv" download>연령별 소득 (.csv)</a><a href="./data/wages-by-age-2024.csv" download>월 소득 비교 (.csv)</a></div>
-          <p>산업통상부 중견기업 기본통계의 전체 기업 유형 기준으로 대졸 신입사원의 평균 초임은 전년보다 195만 원 올랐습니다. 계산기의 2024년 추정치 3,846만 원보다 95만 원 높습니다.</p>
-          <p>현재 30세라면 입력한 연봉이 5,000만 원이어도 첫해는 2026년 추정치 4,055만 원으로 계산됩니다.</p>
-          <div class="change-links"><a href="https://kosis.kr/statHtml/statHtml.do?orgId=115&amp;tblId=DT_14217M_241">국가통계포털 신입 평균 초임</a><a href="./data/new-hire-2024.csv" download>초임 비교 (.csv)</a></div>
+      </li>
+      <li>
+        <time datetime="2026-11-30">2026. 11. 30.</time>
+        <p>연금 가이드에 연도별 기금 적립금과 누적 운용수익금을 비교하는 그래프를 추가했습니다.</p>
+      </li>
+      <li>
+        <time datetime="2026-10-20">2026. 10. 20.</time>
+        <p>청년의 첫 국민연금 보험료 지원 신청 현황을 다룬 기사를 가이드에 소개했습니다.</p>
+      </li>
+      <li>
+        <time datetime="2026-07-07">2026. 07. 07.</time>
+        <p>계산 결과에 직장가입자 기준으로 보험료를 계산한다는 안내를 넣었습니다.</p>
+      </li>
+      <li>
+        <time datetime="2026-06-03">2026. 06. 03.</time>
+        <p>가입 기간과 연봉에 따른 예상 총수령액을 표로 비교할 수 있게 했습니다.</p>
+      </li>
+      <li>
+        <time datetime="2026-06-02">2026. 06. 02.</time>
+        <p>첫 화면에 국민연금과 개인연금을 같은 납입액으로 비교한다는 설명을 넣었습니다.</p>
+      </li>
+      <li>
+        <time datetime="2026-05-31">2026. 05. 31.</time>
+        <p>계산기 이용 횟수와 관련 링크 클릭 수를 집계하기 시작했습니다.</p>
+      </li>
+      <li>
+        <time datetime="2026-05-28">2026. 05. 28.</time>
+        <p>결과 화면에서 연금 가이드와 국민연금공단 예상연금 조회를 나란히 배치했습니다.</p>
+      </li>
+      <li>
+        <time datetime="2026-05-27">2026. 05. 27.</time>
+        <p>나이와 연봉이 담긴 링크를 열면 자동으로 계산하도록 했습니다.</p>
+      </li>
+      <li>
+        <time datetime="2026-05-23">2026. 05. 23.</time>
+        <p>가이드 그래프의 전국 평균 표시를 막대와 겹치지 않도록 옮겼습니다.</p>
+      </li>
+      <li>
+        <time datetime="2026-05-22">2026. 05. 22.</time>
+        <p>계산 근거를 별도 페이지로 옮기고, 기대수명까지의 세후 월수령액을 표시했습니다.</p>
+      </li>
+      <li>
+        <time datetime="2026-05-19">2026. 05. 19.</time>
+        <p>수령 시작 나이에 따라 월수령액이 어떻게 달라지는지 그래프로 비교할 수 있게 했습니다.</p>
+      </li>
+      <li>
+        <time datetime="2026-04-05">2026. 04. 05.</time>
+        <p>페이지 하단에 제작자 소개 링크를 추가했습니다.</p>
+      </li>
+      <li>
+        <time datetime="2026-03-21">2026. 03. 21.</time>
+        <p>서비스 이름을 Your Future로 바꾸고 총수령액 분포 그래프를 추가했습니다.</p>
+      </li>
+      <li>
+        <time datetime="2026-03-19">2026. 03. 19.</time>
+        <p>연금 가입 시작 나이를 추정할 때 사용한 평균 취업 연령의 출처를 밝혔습니다.</p>
+      </li>
+      <li>
+        <time datetime="2026-03-18">2026. 03. 18.</time>
+        <p>연령별 중위소득 자료를 반영하고 나이와 연봉만으로 계산할 수 있게 했습니다.</p>
+      </li>
+      <li>
+        <time datetime="2025-12-19">2025. 12. 19.</time>
+        <p>과거와 미래의 펀드 수익률을 구분해 적용하도록 고치고 상품별 설명을 추가했습니다.</p>
+      </li>
+      <li id="first-release" tabindex="-1">
+        <time datetime="2025-12-18">2025. 12. 18.</time>
+        <div class="release">
+          <h2>최초 등록</h2>
+          <p>국민연금과 개인연금의 예상 수령액을 비교하는 계산기와 연금 가이드를 공개했습니다. 2025년 3분기 공시 상품 2,003개 중 1,295개를 비교했습니다.</p>
         </div>
-      </details>
-    </section>
+      </li>
+    </ol>
   </div>
   <footer class="update-foot"><span>Your Future</span><a href="#top">맨 위로</a></footer>
 </main>

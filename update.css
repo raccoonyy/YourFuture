@@ -1,18 +1,24 @@
-.changes {min-width:0; padding-top:var(--space-xl); font-variant-numeric:tabular-nums}
-.change-title,.page-update .update-foot {display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:var(--space-xs) var(--space-lg)}
+.changes {min-width:0;padding-top:var(--space-xl);font-variant-numeric:tabular-nums}
+.change-title,.page-update .update-foot {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:var(--space-xs) var(--space-md)}
 .change-title {margin-bottom:var(--space-box)}
-.change-title p,.page-update .update-foot {color:var(--color-muted);font-size:var(--text-sm)}
-.change-title time {margin-inline-start:var(--space-xs)}
-.changes .change {
-  display:grid;grid-template-columns:minmax(0, .46fr) minmax(0, 1fr);
-  gap:var(--space-md) var(--gap-columns);align-items:start;
-  padding-block:var(--space-lg); border-top:var(--rule-hair) solid var(--color-ink);
-}
-.change > * {min-width:0}
-.change-topic {grid-row:1 / 3}
-.change-topic p {margin-top:var(--space-sm);font-size:var(--text-md);font-weight:600;color:var(--color-muted)}
-.change-topic .applied {color:var(--color-accent)}
-.change > :not(.change-topic) {grid-column:2}
+.change-title a {gap:var(--space-xs)}
+.change-title a span {font-size:var(--text-lg)}
+.history {list-style:none;margin:0;padding:0;border-top:var(--rule-hair) solid var(--color-ink)}
+.history li {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:var(--gap-columns);align-items:baseline;padding-block:var(--space-unit)}
+.history li+li {border-top:var(--rule-hair) solid var(--color-rule)}
+.history li.latest {padding-block:var(--space-lg)}
+.history li.latest+li {border-top-color:var(--color-ink)}
+.history li>time,.latest-date,.page-update .update-foot {color:var(--color-muted);font-size:var(--text-sm)}
+.history li>time {font-size:var(--text-md);font-weight:600}
+.history time {white-space:nowrap}
+.latest-date time {display:block;color:var(--color-deep);font-size:var(--text-xl);font-weight:600;margin-top:var(--space-2xs)}
+.release {min-width:0}
+.release h2 {font-size:var(--text-xl);margin-bottom:var(--space-xs)}
+.release>p {color:var(--color-ink-2)}
+.release strong {color:var(--color-deep)}
+#first-release {padding-block:var(--space-lg)}
+#first-release:target h2 {color:var(--color-deep)}
+.release details:first-of-type {margin-top:var(--space-unit)}
 .change table {width:100%;text-align:right;border-collapse:collapse;font-variant-numeric:tabular-nums}
 .change th,.change td {font:400 var(--text-md)/1.5 var(--font-body);padding:var(--space-sm) 0;vertical-align:middle}
 .change :is(th,td):first-child {text-align:left}
@@ -25,11 +31,13 @@
 .change .comparison td:last-child {color:var(--color-ink)}
 .change .comparison strong {margin-right:var(--space-2xs);font:400 var(--text-3xl)/1.15 var(--font-display);letter-spacing:-.025em}
 .change-note,.change-detail p {font-size:var(--text-md);line-height:1.65;color:var(--color-ink-2)}
-.change details {border-top:var(--rule-hair) solid var(--color-rule)}
-.change summary {min-height:48px;display:flex;gap:var(--space-md);align-items:center;justify-content:space-between;cursor:pointer;list-style:none;font:600 var(--text-sm)/1.5 var(--font-body);color:var(--color-deep)}
+.change {border-top:var(--rule-hair) solid var(--color-rule)}
+.change summary {min-height:48px;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:var(--space-sm);align-items:center;cursor:pointer;list-style:none;font:600 var(--text-sm)/1.5 var(--font-body);color:var(--color-deep)}
+.change .status {font-weight:500;color:var(--color-muted)}
+.change .status.applied {color:var(--color-deep)}
 .change summary::-webkit-details-marker {display:none}
 .change summary::after {content:"";width:9px;height:9px;flex:none;margin-inline-end:var(--space-2xs);border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
-.change details[open] summary::after {transform:rotate(225deg)}
+.change[open] summary::after {transform:rotate(225deg)}
 .change-detail {display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-md);padding-block:var(--space-sm) var(--space-lg)}
 .change-detail p {max-width:none}
 .change-links {display:flex;gap:0 var(--space-unit);flex-wrap:wrap}
@@ -47,28 +55,29 @@
 @media (hover:hover) {
   .page-update .work :is(a,summary):hover {color:var(--color-accent)}
 }
-@media (max-width:56rem) {
-  .changes {padding-top:var(--space-xl)}
-  .change-title {margin-bottom:var(--space-box)}
-  .changes .change {display:block;padding-block:var(--space-lg) var(--space-sm)}
-  .change-topic {display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-xs);margin-bottom:var(--space-lg)}
-  .change-topic p {margin-top:0;white-space:nowrap;font-size:var(--text-sm)}
-  .change-note {margin-block:var(--space-xs) var(--space-md)}
+
+@media (max-width:48rem) {
+  .changes {padding-top:var(--space-box)}
+  .change-title {margin-bottom:var(--space-unit)}
+  .history li {grid-template-columns:minmax(0,1fr);gap:var(--space-2xs);padding-block:var(--space-md)}
+  .history li>time {font-size:var(--text-sm)}
+  .history li.latest {padding-block:var(--space-unit) var(--space-xs)}
+  .latest-date {display:flex;align-items:baseline;flex-wrap:wrap;gap:var(--space-xs);margin-bottom:var(--space-xs)}
+  .latest-date time {font-size:var(--text-md);margin:0}
+  .release h2 {font-size:var(--text-lg)}
+  .release details:first-of-type {margin-top:var(--space-md)}
 }
 @media (max-width:35rem) {
-  .changes {padding-top:var(--space-box)}
-  .change-title {display:block;margin-bottom:var(--space-lg)}
-  .change-title p {margin-top:var(--space-xs)}
-  .change-topic {margin-bottom:var(--space-md)}
-  .change-topic h2 {font-size:var(--text-lg)}
   .change .comparison thead th:first-child {width:37%}
   .change .comparison thead th,.change .comparison td,.change .comparison tbody th {font-size:var(--text-sm)}
   .change .comparison strong {font-size:var(--text-xl)}
   .change .comparison tbody th {text-wrap:balance}
   .change-note {font-size:var(--text-sm)}
 }
-@media (max-width:22rem) {
-  .change-topic h2 {font-size:var(--text-md)}
+@media (max-width:23rem) {
+  .page-update .change-title h1 {font-size:var(--text-2xl)}
+  .change-title {gap:var(--space-xs)}
+  .change summary {gap:var(--space-xs)}
   .change .comparison strong {font-size:var(--text-lg)}
   .change .comparison thead th {font-size:.8125rem}
 }
