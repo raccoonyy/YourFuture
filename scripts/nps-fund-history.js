@@ -21,7 +21,7 @@
 
   function describeYear(row) {
     const incomeShare = row.cumulativeIncome / row.assetsTrillion * 100;
-    return `${periodLabel(row)} · 적립금 ${preciseNumber.format(row.assetsTrillion)}조 원 · 누적 운용수익금 ${preciseNumber.format(row.cumulativeIncome)}조 원 (적립금의 ${number.format(incomeShare)}%) · 해당 연도 수익률 ${row.returnPercent.toFixed(2)}%`;
+    return `${periodLabel(row)}, 적립금 ${preciseNumber.format(row.assetsTrillion)}조 원, 누적 운용수익금 ${preciseNumber.format(row.cumulativeIncome)}조 원 (적립금의 ${number.format(incomeShare)}%), 해당 연도 수익률 ${row.returnPercent.toFixed(2)}%`;
   }
 
   function selectYear(year) {
@@ -53,7 +53,7 @@
     const labelEvery = Math.max(1, Math.ceil(visibleYears.length / Math.max(2, Math.floor(plotWidth / 55))));
     const parts = [
       '<title id="fund-svg-title">국민연금 기금 적립금의 구성</title>',
-      '<desc id="fund-svg-description">각 막대의 전체 높이는 적립금입니다. 금색은 출범 이후 누적 운용수익금입니다. 막대 또는 아래 연도 선택으로 값을 확인할 수 있고, 표에서도 동일한 자료를 제공합니다.</desc>',
+      '<desc id="fund-svg-description">각 막대의 전체 높이는 적립금입니다. 주홍색은 출범 이후 누적 운용수익금입니다. 막대 또는 아래 연도 선택으로 값을 확인할 수 있고, 표에서도 동일한 자료를 제공합니다.</desc>',
       '<text class="fund-axis" x="0" y="16">조 원</text>'
     ];
     for (let value = 0; value <= yMax; value += 300) {
@@ -88,13 +88,13 @@
   function renderPeriod() {
     visibleYears = expanded ? history : history.filter(row => row.year >= data.defaultPeriod.from && row.year <= data.defaultPeriod.to);
     const last = visibleYears[visibleYears.length - 1];
-    document.getElementById('fund-chart-title').textContent = `기금 적립금의 구성 · ${visibleYears[0].year}~${last.year}년`;
-    document.getElementById('fund-chart-caption').textContent = `${expanded ? '1988~2025년은 연말, 2026년은 9월 말 잠정치' : '각 연도 말 기준'} · 단위: 조 원 · 누적 수익금은 표시 기간과 관계없이 1988년부터 합산합니다.`;
+    document.getElementById('fund-chart-title').textContent = `기금 적립금의 구성, ${visibleYears[0].year}~${last.year}년`;
+    document.getElementById('fund-chart-caption').textContent = `${expanded ? '1988~2025년은 연말, 2026년은 9월 말 잠정치' : '각 연도 말 기준'}, 단위: 조 원, 누적 수익금은 표시 기간과 관계없이 1988년부터 합산합니다.`;
     document.getElementById('fund-assets-label').textContent = `${periodLabel(last)} 기금 적립금`;
     document.getElementById('fund-assets-value').textContent = `${number.format(last.assetsTrillion)}조 원`;
     document.getElementById('fund-income-label').textContent = `${history[0].year}~${periodLabel(last)} 누적 운용수익금`;
     document.getElementById('fund-income-value').textContent = `${number.format(last.cumulativeIncome)}조 원`;
-    const toggleLabel = expanded ? '접기 · 2016~2025년만 보기' : `전체 기간 보기 (${history[0].year}~${history[history.length - 1].year}년)`;
+    const toggleLabel = expanded ? '접기, 2016~2025년만 보기' : `전체 기간 보기 (${history[0].year}~${history[history.length - 1].year}년)`;
     toggle.setAttribute('aria-label', toggleLabel);
     toggle.title = toggleLabel;
     toggle.setAttribute('aria-expanded', String(expanded));
@@ -120,7 +120,7 @@
         return { ...row, cumulativeIncome, netContributions: Math.round((row.assetsTrillion - cumulativeIncome) * 1000) / 1000 };
       });
       document.getElementById('fund-return-value').textContent = `${data.annualizedReturn.percent.toFixed(2)}%`;
-      document.getElementById('fund-return-period').textContent = `${data.annualizedReturn.from}~${data.annualizedReturn.to}년 · 공식 공시 기준`;
+      document.getElementById('fund-return-period').textContent = `${data.annualizedReturn.from}~${data.annualizedReturn.to}년, 공식 공시 기준`;
       renderPeriod();
       toggle.disabled = false;
       toggle.hidden = false;

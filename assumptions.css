@@ -1,0 +1,200 @@
+.basis-intro, .basis-close {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:var(--gap-columns);
+}
+.basis-intro {
+  padding-block:var(--space-2xl) var(--space-xl);
+}
+.basis-intro p {
+  margin-top:var(--space-md);
+  color:var(--color-ink-2);
+  font-size:var(--text-lg);
+}
+.basis-intro a, .basis-close a, .basis-list a, .basis-phrase {
+  flex-shrink:0;
+  white-space:nowrap;
+}
+.basis-principle {
+  display:grid;
+  grid-template-columns:minmax(0,0.86fr) minmax(0,1.14fr);
+  column-gap:var(--gap-columns);
+  row-gap:var(--space-lg);
+  align-items:center;
+  background:var(--color-field);
+  color:var(--color-field-ink);
+  padding:var(--space-xl);
+  margin-bottom:var(--space-md);
+}
+.work .basis-principle h2 { color:var(--color-field-ink) }
+.basis-principle-copy p {
+  margin-top:var(--space-md);
+  line-height:1.75;
+  color:var(--color-field-muted);
+}
+.basis-formula {
+  border-left:1px solid var(--color-field-rule);
+  padding-left:var(--space-xl);
+}
+.basis-formula .equation {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  gap:var(--space-xs) var(--space-sm);
+  font-size:var(--text-lg);
+  font-weight:600;
+}
+.basis-formula .equation strong {
+  font:400 var(--text-2xl)/1.4 var(--font-display);
+  letter-spacing:-.035em;
+  white-space:nowrap;
+}
+.basis-index {
+  margin-top:var(--space-md);
+  padding-top:var(--space-md);
+  border-top:1px solid var(--color-gold);
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:var(--space-2xs) var(--space-sm);
+}
+.basis-index b {
+  font:400 var(--text-xl)/1.4 var(--font-display);
+  letter-spacing:-.02em;
+  margin-left:var(--space-xs);
+}
+.basis-index span:last-child, .basis-limit {
+  font-size:var(--text-sm);
+  color:var(--color-field-muted);
+}
+.basis-limit {
+  grid-column:1/-1;
+  border-top:1px solid var(--color-field-rule);
+  padding-top:var(--space-md);
+}
+.basis-section {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,3fr);
+  gap:var(--gap-columns);
+  padding-block:var(--space-xl);
+  border-bottom:1px solid var(--color-rule);
+}
+.basis-section > h2 { align-self:start }
+.basis-list {
+  margin:0;
+  padding-top:var(--space-xs);
+}
+.basis-list > div {
+  display:grid;
+  grid-template-columns:9rem minmax(0,1fr) 8rem;
+  column-gap:var(--space-lg);
+  align-items:baseline;
+  border-top:1px dotted var(--color-gold);
+  padding-block:var(--space-unit);
+}
+.basis-list > div:first-child {
+  padding-top:0;
+  border-top:0;
+}
+.basis-list > div:last-child { padding-bottom:0 }
+.basis-list dt, .basis-list b { font-weight:600; color:var(--color-ink) }
+.basis-list dd {
+  margin:0;
+  color:var(--color-ink-2);
+  line-height:1.7;
+  min-width:0;
+}
+.basis-list dd:nth-child(2):last-child { grid-column:2/-1 }
+.basis-list dd:nth-child(3) { text-align:right }
+.basis-list dd + dd a, .basis-list .fss {
+  font-size:var(--text-sm);
+  font-weight:600;
+}
+.basis-list dd p + p { margin-top:var(--space-sm) }
+.reading .basis-list a {
+  position:relative;
+  display:inline-block;
+}
+.reading .basis-list a::after {
+  content:"";
+  position:absolute;
+  inset:calc(-1 * var(--space-sm)) 0;
+}
+.reading .basis-list a:hover { text-decoration-thickness:2px }
+.basis-products {
+  width:100%;
+  margin-top:var(--space-box);
+  border-collapse:collapse;
+  color:var(--color-ink);
+  background:var(--color-paper-2);
+  font-variant-numeric:tabular-nums;
+  text-align:right;
+  white-space:nowrap;
+}
+.basis-products caption {
+  text-align:left;
+  padding-bottom:var(--space-sm);
+  color:var(--color-ink);
+  font-weight:600;
+}
+.basis-products :is(th,td) {
+  padding:var(--space-sm) var(--space-unit);
+  border-bottom:1px solid var(--color-rule);
+}
+.basis-products th { font-weight:600 }
+.basis-products thead th {
+  border-top:var(--rule-bar) solid var(--color-ink);
+  border-bottom-color:var(--color-gold);
+  color:var(--color-muted);
+  font-size:var(--text-sm);
+}
+.basis-products th:first-child { text-align:left }
+.basis-caution {
+  margin-top:var(--space-sm);
+  color:var(--color-muted);
+  font-size:var(--text-sm);
+}
+.basis-close { padding-top:var(--space-xl) }
+.basis-question {
+  font:700 var(--text-xl)/1.45 var(--font-display);
+  letter-spacing:var(--tracking-display);
+  margin-bottom:var(--space-sm);
+}
+.basis-question + p { color:var(--color-ink-2) }
+@media (max-width:72rem) {
+  .basis-principle { padding:var(--space-box); grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) }
+  .basis-formula { padding-left:var(--space-lg) }
+  .basis-formula .equation strong { font-size:var(--text-xl) }
+  .basis-section { grid-template-columns:minmax(0,1fr); gap:var(--space-md) }
+  .basis-list { padding-top:var(--space-xs) }
+}
+@media (max-width:52rem) {
+  .basis-list > div { grid-template-columns:8rem minmax(0,1fr); gap:var(--space-sm) var(--space-lg) }
+  .basis-list dd:nth-child(3) { grid-column:2; text-align:left }
+  .basis-principle { grid-template-columns:minmax(0,1fr) }
+  .basis-formula { padding:0; border:0 }
+  .basis-intro, .basis-close { flex-direction:column; align-items:flex-start; gap:var(--space-unit) }
+}
+@media (max-width:40rem) {
+  .basis-intro { padding-block:var(--space-box) var(--space-lg) }
+  .basis-intro p { font-size:var(--text-md); margin-top:var(--space-sm) }
+  .basis-principle { padding:var(--space-unit); margin-bottom:0; row-gap:var(--space-unit) }
+  .basis-principle-copy p { margin-top:var(--space-sm); font-size:var(--text-sm) }
+  .basis-formula .equation { flex-direction:column; align-items:flex-start; font-size:var(--text-md) }
+  .basis-formula .equation strong { font-size:var(--text-lg) }
+  .basis-index { flex-direction:column; align-items:flex-start }
+  .basis-section { padding-block:var(--space-box) }
+  .basis-list > div { display:block; padding-block:var(--space-md) }
+  .basis-list dt { margin-bottom:var(--space-2xs) }
+  .basis-list dd + dd { margin-top:var(--space-xs) }
+  .basis-products :is(th,td) { padding:var(--space-sm) var(--space-xs) }
+  .basis-products tbody th { font-size:var(--text-sm) }
+  .basis-close { padding-top:var(--space-box) }
+  .basis-close a { width:100% }
+}
+@media (max-width:22rem) {
+  .basis-principle { padding:var(--space-md) }
+  .basis-formula .equation strong { font-size:var(--text-md) }
+}

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html class="dark" lang="ko">
+<html lang="ko">
 <head>
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -11,12 +11,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Your Future - 국민연금, 수익률이 정말 안 좋을까요?</title>
-  <meta name="description" content="국민연금은 정말 손해일까요? 나이와 세전 연봉을 입력하면 같은 금액을 개인연금에 납부했을 때의 수익률과 직접 비교할 수 있어요. 전체 연금저축 1,296개 중 77위인 국민연금의 실력을 확인해 보세요.">
+  <meta name="description" content="나이와 세전 연봉을 입력하면 국민연금과 금감원 공시 연금저축펀드·ETF의 예상 세후 총수령액을 같은 납입액으로 비교할 수 있습니다.">
   <link rel="canonical" href="https://yourfuture.raccoony.dev/">
   <meta property="og:site_name" content="Your Future">
   <meta property="og:type" content="website">
   <meta property="og:title" content="국민연금, 수익률이 정말 안 좋을까요?">
-  <meta property="og:description" content="국민연금과 개인연금의 수익률을 비교해보세요. 전체 연금저축 1,296개 중 77위인 국민연금의 실력을 직접 확인할 수 있어요.">
+  <meta property="og:description" content="같은 금액을 납입하면 얼마를 받을까요? 국민연금과 금감원 공시 펀드·ETF의 예상 세후 총수령액을 비교하세요.">
   <meta property="og:image" content="https://yourfuture.raccoony.dev/docs/preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -24,343 +24,105 @@
   <meta property="og:locale" content="ko_KR">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="국민연금, 수익률이 정말 안 좋을까요?">
-  <meta name="twitter:description" content="국민연금과 개인연금의 수익률을 비교해보세요. 전체 연금저축 1,296개 중 77위인 국민연금의 실력을 직접 확인할 수 있어요.">
+  <meta name="twitter:description" content="같은 금액을 납입하면 얼마를 받을까요? 국민연금과 금감원 공시 펀드·ETF의 예상 세후 총수령액을 비교하세요.">
   <meta name="twitter:image" content="https://yourfuture.raccoony.dev/docs/preview.png">
-  <meta name="twitter:image" content="https://yourfuture.raccoony.dev/docs/preview.png">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            'background': '#121414',
-            'canvas': '#141414',
-            'surface': '#121414',
-            'surface-dim': '#121414',
-            'surface-bright': '#37393a',
-            'surface-container-lowest': '#0c0f0f',
-            'surface-container-low': '#1a1c1c',
-            'surface-container': '#1e2020',
-            'surface-container-high': '#282a2b',
-            'surface-container-highest': '#333535',
-            'surface-variant': '#333535',
-            'on-surface': '#e2e2e2',
-            'on-surface-variant': '#d1c5b4',
-            'on-background': '#e2e2e2',
-            'primary': '#e9c176',
-            'primary-container': '#c5a059',
-            'muted-gold': '#c5a059',
-            'on-primary': '#412d00',
-            'secondary': '#c8c6c5',
-            'outline': '#9a8f80',
-            'outline-variant': '#4e4639',
-            'divider-subtle': '#404040',
-            'text-muted': '#888888',
-            'error': '#ffb4ab',
-            'on-error': '#690005'
-          },
-          borderRadius: {
-            'DEFAULT': '0',
-            'none': '0',
-            'sm': '0',
-            'lg': '0',
-            'xl': '0',
-            'full': '9999px'
-          },
-          spacing: {
-            'unit': '4px',
-            'gutter': '32px',
-            'section-gap': '80px',
-            'margin-mobile': '20px',
-            'margin-desktop': '64px'
-          },
-          fontFamily: {
-            'sans': ['Hanken Grotesk', 'Pretendard', '-apple-system', 'BlinkMacSystemFont', 'system-ui', 'sans-serif'],
-            'display-lg': ['Libre Caslon Text', 'serif'],
-            'display-lg-mobile': ['Libre Caslon Text', 'serif'],
-            'headline-md': ['Libre Caslon Text', 'serif'],
-            'headline-sm': ['Libre Caslon Text', 'serif'],
-            'body-lg': ['Hanken Grotesk', 'Pretendard', 'sans-serif'],
-            'body-md': ['Hanken Grotesk', 'Pretendard', 'sans-serif'],
-            'data-lg': ['Hanken Grotesk', 'Pretendard', 'sans-serif'],
-            'label-caps': ['Hanken Grotesk', 'Pretendard', 'sans-serif'],
-            'caption': ['Hanken Grotesk', 'Pretendard', 'sans-serif']
-          },
-          fontSize: {
-            'display-lg': ['48px', { lineHeight: '1.2', fontWeight: '700' }],
-            'display-lg-mobile': ['32px', { lineHeight: '1.2', fontWeight: '700' }],
-            'headline-md': ['28px', { lineHeight: '1.3', fontWeight: '600' }],
-            'headline-sm': ['20px', { lineHeight: '1.4', fontWeight: '600' }],
-            'body-lg': ['18px', { lineHeight: '1.6', fontWeight: '400' }],
-            'body-md': ['16px', { lineHeight: '1.6', fontWeight: '400' }],
-            'data-lg': ['32px', { lineHeight: '1.1', fontWeight: '500' }],
-            'label-caps': ['12px', { lineHeight: '1.0', letterSpacing: '0.1em', fontWeight: '600' }],
-            'caption': ['13px', { lineHeight: '1.5', fontWeight: '400' }]
-          }
-        }
-      }
-    }
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap">
-  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <style>
-    body {
-      font-feature-settings: 'tnum';
-      background-color: #121414;
-      color: #e2e2e2;
-      word-break: keep-all;
-    }
-
-    .material-symbols-outlined {
-      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-    }
-
-    /* 1px 하어라인 디바이더 */
-    .divider-h { height: 1px; width: 100%; background-color: #404040; }
-    .divider-v { width: 1px; background-color: #404040; }
-
-    /* 하단 보더만 있는 입력 필드 */
-    .input-underline {
-      border: none;
-      border-bottom: 1px solid #404040;
-      background: transparent;
-      padding: 12px 0;
-      width: 100%;
-      transition: border-color 0.3s ease;
-    }
-    .input-underline:focus { outline: none; border-bottom-color: #c5a059; }
-    .input-underline::placeholder { color: #555; }
-    /* number 스피너 제거 */
-    .input-underline::-webkit-outer-spin-button,
-    .input-underline::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
-    .input-underline { -moz-appearance: textfield; }
-
-    /* 골드 버튼 */
-    .gold-button {
-      background-color: #c5a059;
-      color: #121414;
-      padding: 16px;
-      width: 100%;
-      text-align: center;
-      font-weight: 600;
-      cursor: pointer;
-      border: none;
-      transition: opacity 0.2s ease;
-    }
-    .gold-button:hover { opacity: 0.9; }
-    .gold-button:disabled { opacity: 0.6; cursor: default; }
-
-    /* 수익률 비교 막대 */
-    .rate-bar-track { background: #282a2b; }
-    .rate-bar-fill { background: #c5a059; }
-    .rate-bar-fill-muted { background: #9a8f80; }
-    .rate-bar-fill-soft { background: #4e4639; }
-
-    /* 스크롤 등장 애니메이션 */
-    .reveal {
-      opacity: 0;
-      transform: translateY(22px);
-      transition: opacity 0.7s ease, transform 0.7s ease;
-    }
-    .reveal.is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    details[open] .details-arrow { transform: rotate(180deg); }
-
-    /* 가로 스크롤 가능 표의 우측 가장자리 페이드 — "오른쪽에 더 있음" 시각 신호 */
-    .fade-right-edge {
-      -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 3rem), transparent 100%);
-              mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 3rem), transparent 100%);
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .reveal {
-        transition: none !important;
-        opacity: 1 !important;
-        transform: none !important;
-      }
-    }
-
-    /* 도움말 아이콘 (?) + 툴팁 */
-    .help-icon {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 15px;
-      height: 15px;
-      border-radius: 50%;
-      background: #282a2b;
-      color: #888888;
-      font-size: 10px;
-      font-weight: 700;
-      line-height: 1;
-      cursor: pointer;
-      margin-left: 4px;
-      padding: 0;
-      vertical-align: middle;
-      transition: background 0.15s ease, color 0.15s ease;
-      position: relative;
-      border: none;
-      font-family: inherit;
-    }
-    .help-icon:hover,
-    .help-icon:focus-visible {
-      background: rgba(197, 160, 89, 0.2);
-      color: #e9c176;
-      outline: none;
-    }
-    .help-icon[data-tooltip]:hover::after,
-    .help-icon[data-tooltip]:focus-visible::after {
-      content: attr(data-tooltip);
-      position: absolute;
-      bottom: calc(100% + 8px);
-      left: 50%;
-      transform: translateX(-50%);
-      background: #1e2020;
-      color: #e2e2e2;
-      border: 1px solid #c5a059;
-      padding: 8px 12px;
-      font-size: 11px;
-      font-weight: 400;
-      line-height: 1.55;
-      letter-spacing: -0.01em;
-      white-space: pre-line;
-      width: max-content;
-      max-width: 240px;
-      text-align: left;
-      z-index: 50;
-      pointer-events: none;
-    }
-    .help-icon[data-tooltip]:hover::before,
-    .help-icon[data-tooltip]:focus-visible::before {
-      content: '';
-      position: absolute;
-      bottom: calc(100% + 3px);
-      left: 50%;
-      transform: translateX(-50%);
-      border: 6px solid transparent;
-      border-top-color: #c5a059;
-      pointer-events: none;
-      z-index: 50;
-    }
-  </style>
+  <link rel="stylesheet" href="./assets/fonts.css">
+  <link rel="stylesheet" href="./utilities.css">
+  <link rel="stylesheet" href="./workspace.css">
+  <link rel="stylesheet" href="./index.css">
 </head>
-<body class="font-sans text-body-md text-on-surface overflow-x-hidden">
+<body class="page-index">
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M2CCW8LC" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
-
-  <!-- 상단 네비게이션 -->
-  <header class="fixed top-0 w-full z-50 bg-background/95 backdrop-blur border-b border-divider-subtle">
-    <div class="flex justify-between items-center w-full px-5 md:px-margin-desktop py-4 max-w-7xl mx-auto">
-      <a href="./index.html" class="font-headline-md text-headline-md text-primary tracking-tight">Your Future</a>
-      <nav class="hidden md:flex gap-8 items-center">
-        <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="./index.html">계산기</a>
-        <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="./guide.html">연금 가이드</a>
-        <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="./assumptions.html">계산 근거</a>
-      </nav>
-      <a href="./guide.html" class="md:hidden font-label-caps text-label-caps text-primary">연금 가이드</a>
-    </div>
+  <header class="mast">
+    <div class="brand"><a href="./index.html" aria-label="Your Future 계산기"><svg viewBox="0 0 40 29" aria-hidden="true"><path fill="currentColor" d="M1 20A19 19 0 0 1 39 20Z M2 23H38L35 26H5Z"/></svg>Your Future</a></div>
+    <nav aria-label="주요 메뉴"><a href="./index.html" aria-current="page">계산기</a><a href="./guide.html">연금 가이드</a><a href="./assumptions.html">계산 근거</a><a href="./update.html">업데이트</a></nav>
   </header>
-
-  <main class="pt-24">
-    <!-- 히어로 + 입력 -->
-    <section class="max-w-7xl mx-auto px-5 md:px-margin-desktop py-12 md:py-section-gap grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
-      <div class="lg:col-span-7 space-y-10">
-        <div class="space-y-4">
-          <span class="font-label-caps text-label-caps text-muted-gold">2026년 개정 기준 반영</span>
-          <h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface leading-tight">
-            국민연금,<br>수익률이 정말 안 좋을까요?
-          </h1>
-          <p class="font-body-lg text-body-lg text-text-muted max-w-lg">
-            똑같은 금액을 개인연금에 납부했을 때와 수익률을 비교해보세요.
-          </p>
-        </div>
-        <div class="space-y-8">
-          <div class="flex gap-5">
-            <span class="material-symbols-outlined text-muted-gold mt-1">trending_up</span>
-            <div>
-              <h3 class="font-headline-sm text-headline-sm text-on-surface">물가연동</h3>
-              <p class="text-text-muted">물가가 오르면 받는 연금도 함께 오릅니다.</p>
-            </div>
-          </div>
-          <div class="flex gap-5">
-            <span class="material-symbols-outlined text-muted-gold mt-1">handshake</span>
-            <div>
-              <h3 class="font-headline-sm text-headline-sm text-on-surface">회사가 절반 부담</h3>
-              <p class="text-text-muted">직장 가입자는 보험료의 절반만 본인이 부담하고 나머지는 회사가 함께 냅니다.</p>
-            </div>
-          </div>
-          <div class="flex gap-5">
-            <span class="material-symbols-outlined text-muted-gold mt-1">leaderboard</span>
-            <div>
-              <h3 class="font-headline-sm text-headline-sm text-on-surface">1,296개 중 77위</h3>
-              <p class="text-text-muted">전체 연금저축 상품과 비교한 국민연금의 수익률 순위입니다.</p>
-            </div>
-          </div>
-        </div>
+  <main class="work">
+    <section class="opening">
+      <div class="question">
+        <h1>국민연금,<br>수익률이 정말<br class="line-break"> 안 좋을까요?</h1>
+        <p>똑같은 금액을 개인연금에 납부했을 때와 수익률을 비교해보세요.</p>
       </div>
-
-      <!-- 입력 패널 -->
-      <aside id="input-section" class="lg:col-span-5 bg-surface-container-low p-8 sm:p-10 border border-divider-subtle">
-        <div class="space-y-10">
-          <div>
-            <span class="font-label-caps text-label-caps text-text-muted">내 조건 입력</span>
-            <h2 class="font-headline-md text-headline-md text-primary mt-2">지금 바로 계산</h2>
-          </div>
-          <div class="space-y-8">
-            <div class="space-y-2">
-              <label class="block font-label-caps text-label-caps text-text-muted">현재 나이</label>
+      <figure class="dial" aria-labelledby="age-meaning">
+        <svg id="age-chart" class="age-chart" viewBox="0 0 560 306" role="img" aria-label="현재 나이와 국민연금 수령 시작 나이" aria-describedby="age-meaning">
+          <g id="age-scale"></g>
+          <g id="age-labels"></g>
+          <g class="dial-center">
+            <text x="280" y="176" class="until">수령 시작까지</text>
+            <text x="280" y="253" class="remaining"><tspan id="age-years"></tspan><tspan class="year-unit" dx="6">년</tspan></text>
+          </g>
+        </svg>
+        <figcaption class="visually-hidden" id="age-meaning" aria-live="polite"></figcaption>
+      </figure>
+    </section>
+    <aside id="input-section" class="calculator" aria-label="내 조건 입력">
+        <div class="controls">
+          <h2 class="visually-hidden">지금 바로 계산</h2>
+          <div class="fields">
+            <div class="field">
+              <label for="currentAge">현재 나이</label>
               <div class="flex items-end gap-2">
-                <input type="number" id="currentAge" value="30" min="20" max="59" placeholder="30"
+                <input type="number" id="currentAge" inputmode="numeric" autocomplete="off" aria-describedby="currentAge-hint" value="30" min="20" max="59" placeholder="30"
                        class="input-underline font-data-lg text-data-lg text-on-surface">
                 <span class="pb-3 text-text-muted">세</span>
               </div>
-              <p class="text-caption text-text-muted">만 20~59세만 계산할 수 있어요.</p>
+              <p id="currentAge-hint" class="hint">만 20~59세</p>
             </div>
-            <div class="space-y-2">
-              <label class="block font-label-caps text-label-caps text-text-muted">세전 연봉</label>
+            <div class="field">
+              <label for="annualSalary">세전 연봉</label>
               <div class="flex items-end gap-2">
-                <input type="number" id="annualSalary" value="5000" min="1" placeholder="5000"
+                <input type="number" id="annualSalary" inputmode="numeric" autocomplete="off" aria-describedby="annualSalary-hint" value="5000" min="1" placeholder="5000"
                        class="input-underline font-data-lg text-data-lg text-on-surface">
                 <span class="pb-3 text-text-muted">만원</span>
               </div>
-              <p class="text-caption text-text-muted">예: 5000 = 연 5,000만 원</p>
+              <p id="annualSalary-hint" class="hint">5000 입력 시 5,000만 원</p>
             </div>
           </div>
-          <button id="calculate-btn" onclick="handleCalculate()" class="gold-button font-label-caps text-label-caps">
+          <button type="button" aria-describedby="estimate-note" id="calculate-btn" onclick="handleCalculate()" class="gold-button font-label-caps text-label-caps">
             <span id="btn-text">내 연금 결과 보기</span>
             <span id="btn-loading" class="hidden">
-              <svg class="animate-spin inline w-5 h-5 mr-2" fill="none" viewBox="0 0 24 24">
+              <svg aria-hidden="true" class="animate-spin inline w-5 h-5 mr-2" fill="none" viewBox="0 0 24 24">
                 <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
                 <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"></path>
               </svg>
-              계산 중...
+              계산 중…
             </span>
           </button>
-          <p class="text-caption text-text-muted leading-relaxed">
-            입력한 값은 저장하지 않아요. 결과는 추정치이며 실제 수령액과 다를 수 있어요.
+        </div>
+        <div class="meta">
+          <p class="year-info">2026년 개정 기준 반영</p>
+          <p class="text-caption text-text-muted leading-relaxed" id="estimate-note">
+            입력한 값은 저장하지 않아요. <br>결과는 추정치이며 실제 수령액과 다를 수 있어요.
           </p>
         </div>
       </aside>
-    </section>
-
-    <!-- 결과 영역 (초기에는 숨김) -->
-    <div id="result-section" class="hidden">
+    <div class="reading"><section class="benefits">
+      <div class="standing">
+        <h2>공시 2,989개 중 <strong>2,322</strong>개</h2>
+        <p>금감원 공시 펀드·ETF 중 비교 조건에 맞는 상품과 세후 총수령액을 비교합니다.</p>
+      </div>
+      <div class="feature">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 18l7-7 4 4 9-10m-7 0h7v7"/></svg>
+        <h2>물가연동</h2>
+        <p>물가가 오르면 받는 연금도 함께 오릅니다.</p>
+      </div>
+      <div class="feature">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2M2 12Q12 16 22 12M12 13v3"/></svg>
+        <h2>회사가 절반 부담</h2>
+        <p>직장 가입자는 보험료의 절반만 본인이 부담하고 나머지는 회사가 함께 냅니다.</p>
+      </div>
+    </section><!-- 결과 영역 (초기에는 숨김) -->
+    <div id="result-section" class="hidden" aria-label="결과 요약">
 
       <!-- 결과 요약 -->
       <section class="max-w-7xl mx-auto px-5 md:px-margin-desktop py-12 md:py-section-gap reveal">
         <div class="divider-h mb-12 md:mb-16"></div>
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter mb-12">
+        <div class="result-heading grid grid-cols-1 gap-gutter mb-12">
           <div>
-            <span class="font-label-caps text-label-caps text-muted-gold">결과 요약</span>
-            <h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface leading-tight mt-3">
+
+          <h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface leading-tight mt-3">
               내가 낸 돈과<br>받을 돈을 비교했어요
             </h2>
           </div>
@@ -379,7 +141,7 @@
 
         <div id="contribution-warning" class="hidden border border-error/40 bg-surface-container px-4 py-3 text-sm text-error mb-10"></div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter border-y border-divider-subtle py-10">
+        <div class="result-amounts grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-gutter border-y border-divider-subtle py-10">
           <div class="space-y-2">
             <span class="font-label-caps text-label-caps text-text-muted">추정 가입 기간</span>
             <div id="contribution-years" class="font-data-lg text-data-lg text-on-surface tabular-nums">-</div>
@@ -455,7 +217,7 @@
 
       <!-- 연도별 수령액 표 (접기/펼치기) -->
       <div class="max-w-7xl mx-auto px-5 md:px-margin-desktop">
-        <details id="yearly-table-section" class="hidden reveal border border-divider-subtle border-l-2 border-l-muted-gold bg-surface-container-low">
+        <details id="yearly-table-section" class="hidden reveal border border-divider-subtle  bg-surface-container-low">
           <summary class="px-6 py-5 sm:px-8 sm:py-6 cursor-pointer flex items-center justify-between gap-4 hover:bg-surface-container transition-colors">
             <div class="min-w-0">
               <div class="font-label-caps text-label-caps text-muted-gold mb-1.5">상세 보기</div>
@@ -464,7 +226,7 @@
               </div>
               <p class="text-caption text-text-muted mt-1.5">수령 시작부터 기대수명까지, 매년 받는 금액과 누적 수령액을 표로 확인해요.</p>
             </div>
-            <svg class="w-6 h-6 text-muted-gold shrink-0 transition-transform details-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg aria-hidden="true" class="w-6 h-6 text-muted-gold shrink-0 transition-transform details-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
             </svg>
           </summary>
@@ -473,7 +235,7 @@
               * 국민연금: 물가연동 (매년 인상) | 개인연금: 고정 수령액 | 모든 금액은 세후 기준<br>
               * 과거의 수익률이 미래의 수익률을 보장하지 않습니다.
             </p>
-            <div class="overflow-x-auto fade-right-edge">
+            <div class="overflow-x-auto" tabindex="0" aria-label="연도별 수령액 비교표">
               <table id="yearly-receiving-table" class="min-w-full text-sm">
                 <!-- JavaScript로 동적 생성 -->
               </table>
@@ -483,15 +245,15 @@
       </div>
 
       <!-- 총수령액 분포 그래프 -->
-      <section id="distribution-chart-section" class="hidden reveal max-w-7xl mx-auto px-5 md:px-margin-desktop py-12 md:py-section-gap">
+      <section id="distribution-chart-section" aria-label="총수령액 분포" class="hidden reveal max-w-7xl mx-auto px-5 md:px-margin-desktop py-12 md:py-section-gap">
         <div class="divider-h mb-12 md:mb-16"></div>
-        <span class="font-label-caps text-label-caps text-muted-gold">총수령액 분포</span>
-        <h3 class="font-headline-md text-headline-md text-on-surface mt-2 mb-3">실제 연금저축펀드와 비교해 볼게요</h3>
+
+          <h3 class="font-headline-md text-headline-md text-on-surface mt-2 mb-3">연금저축펀드·ETF와 비교해 볼게요</h3>
         <p class="font-body-md text-text-muted max-w-2xl mb-8">
-          같은 금액을 납입했을 때, 실제 연금저축펀드 상품들의 총수령액 분포와 국민연금의 위치를 비교합니다.
+          <span id="fund-coverage"></span> 상품별로 3~10년 중 수익률이 양수인 가장 긴 기간을 고르고, 연 30%를 넘으면 제외합니다. 과거 수익률이 계속된다는 가정이므로 실제 결과와 다를 수 있습니다.
         </p>
         <div class="bg-surface-container-low border border-divider-subtle p-4 sm:p-6">
-          <canvas id="distribution-canvas" class="w-full" style="height: 280px;"></canvas>
+          <canvas role="img" aria-label="금감원 공시 연금저축펀드 총수령액 분포와 국민연금의 위치" aria-describedby="distribution-caption" id="distribution-canvas" class="w-full" style="height: 280px;"></canvas>
         </div>
         <p id="distribution-caption" class="text-caption text-text-muted mt-4 text-center"></p>
       </section>
@@ -500,46 +262,46 @@
       <div id="private-pension-section" class="hidden reveal max-w-7xl mx-auto px-5 md:px-margin-desktop py-12 md:py-section-gap"></div>
 
       <!-- 가입기간 × 연봉 그리드 (참고용 시뮬레이션) -->
-      <section id="nps-grid-section" class="hidden reveal max-w-7xl mx-auto px-5 md:px-margin-desktop py-12 md:py-section-gap">
+      <section id="nps-grid-section" aria-label="총수령액 시뮬레이션" class="hidden reveal max-w-7xl mx-auto px-5 md:px-margin-desktop py-12 md:py-section-gap">
         <div class="divider-h mb-12 md:mb-16"></div>
-        <span class="font-label-caps text-label-caps text-muted-gold">총수령액 시뮬레이션</span>
-        <h3 class="font-headline-md text-headline-md text-on-surface mt-2 mb-3">가입 기간과 연봉에 따른 세후 총수령액</h3>
+
+          <h3 class="font-headline-md text-headline-md text-on-surface mt-2 mb-3">가입 기간과 연봉에 따른 세후 총수령액</h3>
         <p class="font-body-md text-text-muted max-w-2xl mb-8">
           가입 시작 시점 연봉과 총 가입 기간이 달라질 때 세후 총수령액(억 원)이 어떻게 달라지는지 참고용 시뮬레이션이에요.
           임금곡선과 단계 보험료율(9%→13%)을 반영했으며, 월 본인부담은 30년 가입 기준 평균입니다.
         </p>
-        <div id="nps-table-container" class="overflow-x-auto"></div>
+        <div id="nps-table-container" class="overflow-x-auto" tabindex="0" aria-label="연봉별 시뮬레이션 표"></div>
       </section>
 
       <!-- 국민연금 장점 -->
-      <section class="max-w-7xl mx-auto px-5 md:px-margin-desktop py-12 md:py-section-gap reveal">
+      <section aria-label="국민연금 비교에서 함께 봐야 할 점" class="max-w-7xl mx-auto px-5 md:px-margin-desktop py-12 md:py-section-gap reveal">
         <div class="divider-h mb-12 md:mb-16"></div>
         <div class="max-w-3xl">
-          <span class="font-label-caps text-label-caps text-muted-gold">국민연금 비교에서 함께 봐야 할 점</span>
+
           <h3 class="font-headline-md text-headline-md text-on-surface mt-2 mb-3">수익률만으로 비교하기 어려운 이유</h3>
           <p class="font-body-md text-text-muted">
             국민연금은 단순 적립식 상품이 아니라 물가연동, 종신지급, 유족 보장, 국가 지급보장을 함께 갖는 공적연금입니다.
           </p>
           <a href="./guide.html#fund-performance" class="inline-block mt-5 text-base text-primary underline underline-offset-4">국민연금 기금 적립금과 누적 운용수익금 보기</a>
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter mt-12">
-          <div class="p-8 border border-divider-subtle hover:border-muted-gold transition-colors space-y-4">
-            <span class="material-symbols-outlined text-4xl text-muted-gold">payments</span>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-gutter mt-12">
+          <div class="benefit-detail">
+
             <h4 class="font-headline-sm text-headline-sm text-on-surface">물가연동</h4>
             <p class="text-body-md text-text-muted">연금을 받는 동안 물가상승률을 반영해 실질 구매력을 지켜요.</p>
           </div>
-          <div class="p-8 border border-divider-subtle hover:border-muted-gold transition-colors space-y-4">
-            <span class="material-symbols-outlined text-4xl text-muted-gold">all_inclusive</span>
+          <div class="benefit-detail">
+
             <h4 class="font-headline-sm text-headline-sm text-on-surface">종신지급</h4>
             <p class="text-body-md text-text-muted">기대수명보다 오래 살아도 연금을 계속 받을 수 있어요.</p>
           </div>
-          <div class="p-8 border border-divider-subtle hover:border-muted-gold transition-colors space-y-4">
-            <span class="material-symbols-outlined text-4xl text-muted-gold">family_restroom</span>
+          <div class="benefit-detail">
+
             <h4 class="font-headline-sm text-headline-sm text-on-surface">유족연금</h4>
             <p class="text-body-md text-text-muted">가입자가 사망해도 배우자 등 유족에게 일부 연금이 이어질 수 있어요.</p>
           </div>
-          <div class="p-8 border border-divider-subtle hover:border-muted-gold transition-colors space-y-4">
-            <span class="material-symbols-outlined text-4xl text-muted-gold">assured_workload</span>
+          <div class="benefit-detail">
+
             <h4 class="font-headline-sm text-headline-sm text-on-surface">국가 보장</h4>
             <p class="text-body-md text-text-muted">국가가 운영하는 공적연금이라 민간 상품과 보장 구조가 달라요.</p>
           </div>
@@ -550,21 +312,21 @@
       <section class="bg-surface-container border-y border-divider-subtle py-16 reveal">
         <div class="max-w-7xl mx-auto px-5 md:px-margin-desktop">
           <div class="text-center mb-10">
-            <span class="font-label-caps text-label-caps text-text-muted">What's Next</span>
-            <h3 class="font-headline-md text-headline-md text-on-surface mt-2">더 알아보기는 어때요?</h3>
+
+          <h3 class="font-headline-md text-headline-md text-on-surface mt-2">더 알아보기는 어때요?</h3>
           </div>
           <div class="grid gap-4 md:grid-cols-2 max-w-4xl mx-auto">
             <a href="./guide.html" onclick="trackEvent('cta_click', { cta_id: 'guide_card' })" class="group border border-divider-subtle hover:border-primary p-6 md:p-7 flex flex-col gap-3 transition-colors">
               <span class="font-label-caps text-label-caps text-text-muted group-hover:text-muted-gold transition-colors">연금 설계 가이드</span>
               <span class="font-headline-sm text-headline-sm text-on-surface">연금에 대해 더 알고 싶어요</span>
               <span class="text-sm text-text-muted">수령액 늘리는 법, 부부·유족연금, 개인연금과 IRP 활용까지 정리한 가이드를 읽어요.</span>
-              <span class="mt-1 inline-flex items-center gap-2 text-primary text-sm group-hover:gap-3 transition-all">가이드 읽기 →</span>
+              <span class="mt-1 inline-flex items-center gap-2 text-primary text-sm  transition-colors">가이드 읽기</span>
             </a>
             <a href="https://www.nps.or.kr/elctcvlcpt/comm/getOHAC0000M3.do?menuId=MN24000936" target="_blank" rel="noopener noreferrer" onclick="trackEvent('cta_click', { cta_id: 'nps_official' })" class="group border border-divider-subtle hover:border-primary p-6 md:p-7 flex flex-col gap-3 transition-colors">
               <span class="font-label-caps text-label-caps text-text-muted group-hover:text-muted-gold transition-colors">국민연금공단 공식 조회</span>
               <span class="font-headline-sm text-headline-sm text-on-surface">정확한 연금을 계산하고 싶어요</span>
               <span class="text-sm text-text-muted">본인 가입 이력을 반영한 공식 예상연금액을 국민연금공단에서 확인해요.</span>
-              <span class="mt-1 inline-flex items-center gap-2 text-primary text-sm group-hover:gap-3 transition-all">공식 조회로 이동 ↗</span>
+              <span class="mt-1 inline-flex items-center gap-2 text-primary text-sm  transition-colors">공식 조회로 이동</span>
             </a>
           </div>
         </div>
@@ -575,7 +337,7 @@
         <details id="assumptions-section" class="reveal border border-divider-subtle bg-surface-container-low">
           <summary class="px-6 py-4 cursor-pointer text-text-muted hover:text-on-surface text-sm font-medium flex items-center justify-between">
             <span>계산에 사용한 기준</span>
-            <svg class="w-4 h-4 text-text-muted transition-transform details-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            <svg aria-hidden="true" class="w-4 h-4 text-text-muted transition-transform details-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
           </summary>
           <div class="px-6 pb-6 text-caption text-text-muted space-y-1.5 leading-relaxed">
             <p>• 2026년 국민연금 개정 기준 적용 (보험료율 9%→13% 단계적 인상, 비례상수 1.29)</p>
@@ -588,11 +350,11 @@
             <p>• 기대수명: 통계청 장래 기대수명 중위값 적용 (<a href="./data/age_expectations.csv" download class="text-primary hover:underline">원본 데이터</a>)</p>
             <p>• 국민연금 세금: 연 350만원 공제 후 5%를 적용한 단순 추정, 총수령액에 반영</p>
             <p>• 개인연금 납입액: 국민연금 본인 부담분과 동일 금액을 같은 추정 가입기간 동안 납입한 것으로 가정</p>
-            <p>• 연금저축 수익률: <a href="https://www.fss.or.kr/fss/lifeplan/goodsCmpr/list4.do?pageIndex=1&menuNo=201274&newYn=Y&orderByParam=&orderByColumn=&criteriaYear=2025&criteriaQuarter=3&paramClassCd=3&penPrinProtecYn=&penProductSellYn=1&penProductFinanceCd=&penReciveTerm=&penFeeStruct=&searchKeyword=" download class="text-primary hover:underline">금융감독원 연금저축 비교공시</a></p>
+            <p>• 연금저축 수익률: <a href="https://www.fss.or.kr/fss/lifeplan/goodsCmpr/list4.do?menuNo=201274&amp;paramClassCd=3&amp;criteriaYear=2026&amp;criteriaQuarter=3" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">금융감독원 연금저축 비교공시</a> (2026년 3분기) · <a class="text-primary hover:underline" href="./data/100lifeplan_fund.csv" download>전체 공시 CSV</a><br>판매 중인 펀드·ETF의 10년, 7년, 5년, 3년 연평균 수익률 중 기간이 가장 긴 양수 값을 선택합니다. 선택한 값이 연 30%를 넘거나 양수 값이 없으면 비교에서 제외합니다.</p>
             <p>• 대표 개인연금 3종 수익률: S&P500 ETF 10%, TDF 2050 5%, 예금형 2.5%를 비교용 가정으로 적용</p>
             <p>• 실제 수익률은 상품과 기간에 따라 달라지며, 손실 가능성이 있습니다</p>
             <p>• 개인연금 수령기간: 국민연금 개시연령부터 기대수명까지 균등 분할</p>
-            <p>• 대표 개인연금 3종 수수료: S&P500 0.03%, TDF 0.5%, 예금형 0%; 금감원 공시 펀드는 개별 수수료율 적용</p>
+            <p>• 대표 개인연금 3종 수수료: S&P500 0.03%, TDF 0.5%, 예금형 0%. 금감원 공시 상품은 수정기준가 수익률을 사용하며 총보수·비용비율(TER)을 추가로 빼지 않습니다.</p>
             <p>• 개인연금 세금: 연 1,500만원 이하 저율과세(3.3~5.5%), 초과 시 분리과세(16.5%)와 종합과세(누진세율) 중 유리한 쪽 적용</p>
             <p class="text-error font-medium pt-2">
               이 계산은 참고용 추정치예요. 실제 수령액은 경제 상황, 정책 변화, 개인 가입 이력에 따라 달라질 수 있어요.
@@ -602,22 +364,22 @@
       </div>
     </div>
 
-    <!-- 푸터 -->
     <footer class="border-t border-divider-subtle">
       <div class="max-w-7xl mx-auto px-5 md:px-margin-desktop py-12 text-center">
         <div class="text-caption text-text-muted">
           <a href="./guide.html" class="text-primary hover:underline font-medium">연금 설계 가이드</a>
-          <span class="mx-2">·</span>
+
           <span>Your Future</span>
         </div>
         <div class="text-caption text-text-muted mt-2">
           Made by <a href="https://raccoony.dev" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">raccoony</a>
         </div>
       </div>
-    </footer>
+    </footer></div>
   </main>
-
   <script>
+    const themeValue = property => getComputedStyle(document.documentElement).getPropertyValue('--' + property).trim();
+
     // ============================================================
     // 전역 변수 및 상수
     // ============================================================
@@ -627,7 +389,7 @@
     let LIFE_EXPECTANCY_DATA = {};
     let AGE_WAGE_GROWTH = null;
     let FUND_PRODUCTS = [];  // CSV에서 로드한 실제 연금저축펀드 상품
-    const FUTURE_RETURN_RATE = 0.0772; // 상위 500개 펀드 평균 수익률
+    let fundDisclosure = null;
 
     const DEFAULT_DATA = {
       updated_at: "2025-01-01",
@@ -806,68 +568,77 @@
       return Object.keys(result).length > 0 ? result : null;
     }
 
+    function parsePensionFunds(csvText) {
+      // The importer keeps one record per line. Names and seller lists may contain commas.
+      function fields(line) {
+        const values = [];
+        let value = '', quoted = false;
+        for (let i = 0; i < line.length; i++) {
+          const char = line[i];
+          if (char === '"') {
+            if (quoted && line[i + 1] === '"') { value += '"'; i++; }
+            else quoted = !quoted;
+          } else if (char === ',' && !quoted) {
+            values.push(value);
+            value = '';
+          } else value += char;
+        }
+        if (quoted) throw new Error('공시 CSV의 따옴표를 확인하세요.');
+        return [...values, value];
+      }
+
+      const [header, ...lines] = csvText.trim().split(/\r?\n/);
+      const columns = fields(header);
+      function column(label) {
+        const index = columns.indexOf(label);
+        if (index < 0) throw new Error(`공시 열 누락 · ${label}`);
+        return index;
+      }
+      const date = column('기준분기'), name = column('상품명'), bank = column('자산운용사');
+      const cost = column('총보수·비용비율(%)'), status = column('판매여부');
+      const periods = [10, 7, 5, 3].map(years => [years, column(`${years}년 연평균 수익률(%)`)]);
+      const products = [];
+      let quarter;
+      for (const line of lines) {
+        const row = fields(line);
+        quarter ??= row[date];
+        if (row.length !== columns.length || row[date] !== quarter || !/^\d{4}Q[1-4]$/.test(quarter)) {
+          throw new Error('공시 분기나 열 수가 맞지 않습니다.');
+        }
+        if (row[status] !== '판매') continue;
+        // 기존 비교 기준 유지. 장기부터 첫 양의 수익률을 택한 뒤 30% 초과 상품을 제외한다.
+        const period = periods.find(([, index]) => Number(row[index]) > 0);
+        if (!period || Number(row[period[1]]) > 30) continue;
+        products.push({
+          name: row[name], bank: row[bank], returnYears: period[0],
+          return: Number(row[period[1]]) / 100,
+          fee: row[cost] === '-' ? null : Number(row[cost]) / 100
+        });
+      }
+      if (!products.length) throw new Error('비교 가능한 공시 상품이 없습니다.');
+      return { products, quarter: quarter.replace('Q', '년 ') + '분기', count: lines.length };
+    }
+
     async function loadPensionFundCSV() {
       try {
         const response = await fetch('./data/100lifeplan_fund.csv');
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        const text = await response.text();
-        const lines = text.split('\n');
-        const products = [];
-
-        function parseCSVLine(line) {
-          const result = [];
-          let current = '';
-          let inQuotes = false;
-          for (let i = 0; i < line.length; i++) {
-            const char = line[i];
-            if (char === '"') { inQuotes = !inQuotes; }
-            else if (char === ',' && !inQuotes) { result.push(current.trim()); current = ''; }
-            else { current += char; }
-          }
-          result.push(current.trim());
-          return result;
-        }
-
-        for (let i = 8; i < lines.length; i++) {
-          const cols = parseCSVLine(lines[i]);
-          if (!cols[0]?.trim()) continue;
-
-          const name = cols[0].trim();
-          const bank = cols[1]?.trim() || '';
-
-          let returnRate = 0, returnYears = 0;
-          if (parseFloat(cols[17]) > 0) { returnRate = parseFloat(cols[17]); returnYears = 10; }
-          else if (parseFloat(cols[16]) > 0) { returnRate = parseFloat(cols[16]); returnYears = 7; }
-          else if (parseFloat(cols[15]) > 0) { returnRate = parseFloat(cols[15]); returnYears = 5; }
-          else if (parseFloat(cols[14]) > 0) { returnRate = parseFloat(cols[14]); returnYears = 3; }
-
-          let feeRate = parseFloat(cols[21]) || parseFloat(cols[20]) || parseFloat(cols[19]) || parseFloat(cols[18]) || 0;
-
-          if (returnRate === 0 || returnRate > 30 || returnRate < -30) continue;
-
-          products.push({
-            id: `fund_${i - 8}`,
-            name, bank,
-            return: returnRate / 100,
-            returnYears,
-            fee: feeRate / 100
-          });
-        }
-        return products;
+        return parsePensionFunds(await response.text());
       } catch (error) {
         console.warn('연금저축펀드 CSV 로드 실패:', error.message);
-        return [];
+        return null;
       }
     }
 
     async function loadAllData() {
-      const [_, inflationRate, lifeExpectancy, agedCompensation, fundProducts] = await Promise.all([
+      const [_, inflationRate, lifeExpectancy, agedCompensation, disclosure] = await Promise.all([
         loadData(), loadInflationData(), loadLifeExpectancyData(), loadAgedCompensationData(), loadPensionFundCSV()
       ]);
       INFLATION_RATE = inflationRate || 0.025;
       LIFE_EXPECTANCY_DATA = lifeExpectancy || { 2025: 84.5 };
       AGE_WAGE_GROWTH = agedCompensation;
-      FUND_PRODUCTS = fundProducts || [];
+      fundDisclosure = disclosure;
+      FUND_PRODUCTS = disclosure?.products ?? [];
     }
 
     // ============================================================
@@ -1149,24 +920,15 @@
 
     /**
      * 실제 연금저축펀드 상품 계산 (CSV 데이터 기반)
-     * 과거 수익률 + 미래 예상 수익률 적용
+     * 공시 연평균 수익률을 납입 기간에 동일하게 적용
      */
     function calculateFundPension(incomes, product, receivingYears) {
-      const pastReturn = product.return - product.fee;
-      const futureReturn = product.return - product.fee;
-      const currentYear = new Date().getFullYear();
-
-      let totalContribution = 0;
+      // 수정기준가에 운용 비용이 반영되어 있으므로 TER은 참고용으로만 표시한다.
       let balance = 0;
-
       for (const item of incomes) {
         const standardMonthly = getStandardMonthlyIncome(item.income);
-        const rate = getContributionRate(item.year);
-        const annualContribution = standardMonthly * 12 * rate / 2;
-        const isPastYear = (item.year ?? currentYear) < currentYear;
-        const effectiveReturn = isPastYear ? pastReturn : futureReturn;
-        balance = balance * (1 + effectiveReturn) + annualContribution;
-        totalContribution += annualContribution;
+        const annualContribution = standardMonthly * 12 * getContributionRate(item.year) / 2;
+        balance = balance * (1 + product.return) + annualContribution;
       }
 
       const monthlyBenefit = Math.round(balance / (receivingYears * 12));
@@ -1176,6 +938,7 @@
         bank: product.bank || '',
         returnRate: product.return,
         fee: product.fee,
+        returnYears: product.returnYears,
         totalBalance: Math.round(balance),
         monthlyBenefit
       };
@@ -1411,7 +1174,7 @@
       // 결과 영역 표시
       document.getElementById('result-section').classList.remove('hidden');
       initializeRevealAnimations();
-      document.getElementById('result-section').scrollIntoView({ behavior: 'smooth' });
+      document.getElementById('result-section').scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
     }
 
     function renderYearlyReceivingTable(data) {
@@ -1434,6 +1197,7 @@
           bank: f.bank,
           returnRate: f.returnRate,
           fee: f.fee,
+          returnYears: f.returnYears,
           monthlyBenefit: f.monthlyBenefit,
           isSimple: false
         }))
@@ -1463,10 +1227,16 @@
       let headerRow = '<tr>';
       headerRow += '<th class="px-3 py-3 text-center font-label-caps text-label-caps text-text-muted sticky left-0 z-20 bg-surface min-w-[64px] border-b border-divider-subtle">연령</th>';
       headerRow += '<th class="px-3 py-3 text-right font-label-caps text-label-caps text-primary sticky left-[64px] z-20 bg-surface min-w-[130px] border-b border-divider-subtle">국민연금</th>';
+      const escapeText = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')
+        .replaceAll('>', '&gt;').replaceAll('"', '&quot;');
       for (const pp of allProducts) {
-        const displayName = pp.name.length > 14 ? pp.name.substring(0, 14) + '...' : pp.name;
-        const netRate = ((pp.returnRate - (pp.fee || 0)) * 100).toFixed(1);
-        headerRow += `<th class="px-3 py-3 text-right font-label-caps text-label-caps text-text-muted min-w-[130px] border-b border-divider-subtle" title="${pp.name}${pp.bank ? ' (' + pp.bank + ')' : ''}\n수익률 ${(pp.returnRate * 100).toFixed(1)}% − 수수료 ${((pp.fee || 0) * 100).toFixed(2)}%">${displayName}<br><span class="font-normal normal-case tracking-normal text-text-muted">연 ${netRate}%</span></th>`;
+        const displayName = escapeText(pp.name.length > 14 ? pp.name.substring(0, 14) + '...' : pp.name);
+        const netRate = ((pp.returnRate - (pp.isSimple ? pp.fee : 0)) * 100).toFixed(1);
+        const detail = pp.isSimple
+          ? `수익률 ${(pp.returnRate * 100).toFixed(1)}% − 수수료 ${(pp.fee * 100).toFixed(2)}%`
+          : `${pp.returnYears}년 연평균 ${(pp.returnRate * 100).toFixed(2)}% · TER ${pp.fee == null ? '미공시' : (pp.fee * 100).toFixed(3) + '%'} (참고용)`;
+        const title = escapeText(pp.name + (pp.bank ? ' (' + pp.bank + ')' : ''));
+        headerRow += `<th class="px-3 py-3 text-right font-label-caps text-label-caps text-text-muted min-w-[130px] border-b border-divider-subtle" title="${title}\n${detail}">${displayName}<br> <span class="font-normal normal-case tracking-normal text-text-muted">연 ${netRate}%</span></th>`;
       }
       headerRow += '</tr>';
 
@@ -1476,10 +1246,10 @@
       totalRow += `<td class="px-3 py-3 text-right font-semibold text-primary sticky left-[64px] z-10 bg-surface-container-low min-w-[130px] border-b border-divider-subtle tabular-nums">${formatCurrency(totalNPS)}</td>`;
       for (let i = 0; i < allProducts.length; i++) {
         const diff = totalPP[i] - totalNPS;
-        const diffColor = diff >= 0 ? 'text-[#7fc08a]' : 'text-[#e08a7f]';
+        const diffColor = diff >= 0 ? 'positive' : 'negative';
         const diffSign = diff >= 0 ? '+' : '−';
         const diffAbs = formatCurrency(Math.abs(diff));
-        totalRow += `<td class="px-3 py-3 text-right font-semibold text-on-surface tabular-nums border-b border-divider-subtle">${formatCurrency(totalPP[i])}<br><span class="text-xs font-normal ${diffColor}">${diffSign}${diffAbs}</span></td>`;
+        totalRow += `<td class="px-3 py-3 text-right font-semibold text-on-surface tabular-nums border-b border-divider-subtle">${formatCurrency(totalPP[i])}<br> <span class="text-xs font-normal ${diffColor}">${diffSign}${diffAbs}</span></td>`;
       }
       totalRow += '</tr>';
 
@@ -1504,15 +1274,15 @@
         const bgColor = isHighlight ? 'bg-surface-container-low' : 'bg-surface';
 
         let row = `<tr class="${bgColor}${isFolded ? ' folded-row hidden' : ''}">`;
-        row += `<td class="px-3 py-2 text-center text-on-surface-variant sticky left-0 z-10 ${bgColor} min-w-[64px] text-sm">${age}세<br><span class="text-xs text-text-muted tabular-nums">${yearAtAge}</span></td>`;
-        row += `<td class="px-3 py-2 text-right text-primary sticky left-[64px] z-10 ${bgColor} min-w-[130px] tabular-nums">${formatCurrency(npsAnnual)}<br><span class="text-xs font-normal text-text-muted">월 ${formatCurrency(npsNetMonthly)}</span></td>`;
+        row += `<td class="px-3 py-2 text-center text-on-surface-variant sticky left-0 z-10 ${bgColor} min-w-[64px] text-sm">${age}세<br> <span class="text-xs text-text-muted tabular-nums">${yearAtAge}</span></td>`;
+        row += `<td class="px-3 py-2 text-right text-primary sticky left-[64px] z-10 ${bgColor} min-w-[130px] tabular-nums">${formatCurrency(npsAnnual)}<br> <span class="text-xs font-normal text-text-muted">월 ${formatCurrency(npsNetMonthly)}</span></td>`;
 
         for (let i = 0; i < allProducts.length; i++) {
           const annualBenefit = allProducts[i].monthlyBenefit * 12;
           const tax = calculatePrivatePensionTax(annualBenefit, age);
           const netAnnual = Math.round(annualBenefit - tax);
           const netMonthly = Math.round(netAnnual / 12);
-          row += `<td class="px-3 py-2 text-right tabular-nums"><span class="text-on-surface">${formatCurrency(netAnnual)}</span><br><span class="text-xs text-text-muted">월 ${formatCurrency(netMonthly)}</span></td>`;
+          row += `<td class="px-3 py-2 text-right tabular-nums"><span class="text-on-surface">${formatCurrency(netAnnual)}</span><br> <span class="text-xs text-text-muted">월 ${formatCurrency(netMonthly)}</span></td>`;
         }
         row += '</tr>';
 
@@ -1520,8 +1290,8 @@
         if (isFolded && !hasFolded) {
           hasFolded = true;
           let toggleRow = '<tr class="fold-toggle-row bg-surface cursor-pointer hover:bg-surface-container-low transition-colors" onclick="toggleFoldedRows()">';
-          toggleRow += `<td class="px-3 py-3 text-center text-text-muted sticky left-0 z-10 bg-surface min-w-[64px]"><svg class="fold-icon inline w-4 h-4 transition-transform text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></td>`;
-          toggleRow += `<td class="px-3 py-3 text-right text-text-muted text-xs sticky left-[64px] z-10 bg-surface min-w-[130px]"><span class="fold-label" data-collapsed-label="${FOLD_START}~${FOLD_END}세 펼쳐 보기">${FOLD_START}~${FOLD_END}세 펼쳐 보기</span></td>`;
+          toggleRow += `<td class="px-3 py-3 text-center text-text-muted sticky left-0 z-10 bg-surface min-w-[64px]"><svg aria-hidden="true" class="fold-icon inline w-4 h-4 transition-transform text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></td>`;
+          toggleRow += `<td class="px-3 py-3 text-right text-text-muted text-xs sticky left-[64px] z-10 bg-surface min-w-[130px]"><button type="button" class="fold-label" aria-expanded="false" data-collapsed-label="${FOLD_START}~${FOLD_END}세 펼쳐 보기">${FOLD_START}~${FOLD_END}세 펼쳐 보기</button></td>`;
           for (let i = 0; i < allProducts.length; i++) {
             toggleRow += '<td class="px-3 py-3 text-right text-text-muted">⋮</td>';
           }
@@ -1551,6 +1321,7 @@
       const isHidden = rows[0]?.classList.contains('hidden');
       rows.forEach(r => r.classList.toggle('hidden'));
       if (label) {
+        label.setAttribute("aria-expanded", String(isHidden));
         label.textContent = isHidden
           ? '접기'
           : (label.dataset.collapsedLabel || '펼쳐 보기');
@@ -1575,14 +1346,14 @@
       const barsHTML = items.map(item => {
         const width = Math.min(100, (item.rate / maxRate) * 100);
         const fillStyle = item.isBreakeven
-          ? 'background:#c5a059;'
-          : 'background:#5a554b;';
+          ? 'background:var(--color-chart);'
+          : 'background:var(--color-chart-other);';
         const labelColor = item.isBreakeven ? 'text-primary font-semibold' : 'text-text-muted';
         const valueColor = item.isBreakeven ? 'text-primary font-semibold' : 'text-on-surface-variant';
         return `
           <div class="grid gap-2 sm:grid-cols-[110px_minmax(0,1fr)_52px] sm:items-center">
             <span class="text-xs ${labelColor}">${item.name}</span>
-            <div class="h-2 overflow-hidden" style="background:#1e2020;">
+            <div class="h-2 overflow-hidden" style="background:var(--color-rule);">
               <div class="h-full" style="width:${width}%;${fillStyle}"></div>
             </div>
             <span class="text-right text-xs ${valueColor} tabular-nums">${item.rate.toFixed(1)}%</span>
@@ -1591,9 +1362,9 @@
 
       container.innerHTML = `
         <div class="divider-h mb-12 md:mb-16"></div>
-        <div class="grid gap-gutter lg:grid-cols-[minmax(0,1fr)_360px] lg:items-start">
+        <div class="grid gap-gutter  lg:items-start">
           <div>
-            <div class="font-label-caps text-label-caps uppercase text-muted-gold mb-3">손익분기점</div>
+            <div class="font-label-caps text-label-caps text-muted-gold mb-3">손익분기점</div>
             <p class="text-body-md sm:text-body-lg text-on-surface-variant leading-relaxed mb-6">
               개인연금이 국민연금의 세후 총수령액과 같아지려면
               <span class="mx-1 text-3xl font-bold tracking-tight text-primary">연 ${breakevenPct}%</span>
@@ -1604,8 +1375,8 @@
             </div>
           </div>
 
-          <div class="text-sm text-on-surface-variant leading-relaxed border-l border-divider-subtle pl-5">
-            <div class="font-label-caps text-label-caps uppercase text-muted-gold mb-3">해석</div>
+          <div class="text-sm text-on-surface-variant leading-relaxed ">
+            <div class="font-label-caps text-label-caps text-muted-gold mb-3">해석</div>
             국민연금은 물가연동과 종신지급을 반영해 수령 기간이 길수록 총수령액이 커질 수 있어요.
             개인연금은 수령액이 고정되면 시간이 지날수록 실질 구매력이 줄어들 수 있어요.
           </div>
@@ -1618,7 +1389,17 @@
       const section = document.getElementById('distribution-chart-section');
       const canvas = document.getElementById('distribution-canvas');
       const caption = document.getElementById('distribution-caption');
-      if (!section || !canvas || !fundResults || fundResults.length === 0) return;
+      const coverage = document.getElementById('fund-coverage');
+      if (!section || !canvas || !caption || !coverage) return;
+      const available = Boolean(fundResults?.length && fundDisclosure);
+      canvas.parentElement.hidden = !available;
+      coverage.parentElement.hidden = !available;
+      if (!available) {
+        section.classList.remove('hidden');
+        caption.textContent = '금감원 공시 자료를 불러오지 못해 펀드 비교와 순위를 표시할 수 없습니다.';
+        return;
+      }
+      coverage.textContent = `${fundDisclosure.quarter} 금감원 공시 ${fundDisclosure.count.toLocaleString('ko-KR')}개 중 비교 기준을 충족한 ${fundResults.length.toLocaleString('ko-KR')}개를 사용했습니다.`;
 
       // 먼저 보이게 해서 크기 측정 가능하게
       section.classList.remove('hidden');
@@ -1675,14 +1456,14 @@
         // 국민연금 실제 백분위
         const betterCount = fundTotals.filter(v => v >= npsTotal).length;
 
-        const pad = { top: 24, right: 40, bottom: 58, left: 40 };
+        const pad = { top: 32, right: 40, bottom: 68, left: 40 };
         const gW = W - pad.left - pad.right;
         const gH = H - pad.top - pad.bottom;
 
         // X축 범위: 백분위 기반(outlier 영향 제한) + 국민연금 포함
         const p02 = sortedFunds[Math.max(0, Math.floor(n * 0.02))];
         const p98 = sortedFunds[Math.min(n - 1, Math.floor(n * 0.98))];
-        const xMin = Math.max(0, p02 - bandwidth * 2);
+        const xMin = Math.max(0, Math.min(p02, npsTotal) - bandwidth * 2);
         const xMax = Math.max(p98, npsTotal) + bandwidth * 2;
         const toX = v => pad.left + ((v - xMin) / (xMax - xMin)) * gW;
 
@@ -1710,7 +1491,7 @@
         }
         ctx.lineTo(toX(xMax), pad.top + gH);
         ctx.closePath();
-        ctx.fillStyle = 'rgba(197, 160, 89, 0.08)';
+        ctx.fillStyle = themeValue('color-chart-fill');
         ctx.fill();
 
         // KDE 곡선
@@ -1721,7 +1502,7 @@
           const py = toY(densities[i]);
           i === 0 ? ctx.moveTo(px, py) : ctx.lineTo(px, py);
         }
-        ctx.strokeStyle = 'rgba(209, 197, 180, 0.7)';
+        ctx.strokeStyle = themeValue('color-chart-other');
         ctx.lineWidth = 1.5;
         ctx.stroke();
 
@@ -1729,26 +1510,27 @@
         ctx.beginPath();
         ctx.moveTo(pad.left, pad.top + gH);
         ctx.lineTo(pad.left + gW, pad.top + gH);
-        ctx.strokeStyle = '#333333';
+        ctx.strokeStyle = themeValue('color-rule');
         ctx.lineWidth = 1;
         ctx.stroke();
 
         // 평균선 (가는 점선)
         const meanX = toX(mean);
+        const npsX = toX(npsTotal);
         ctx.setLineDash([2, 5]);
         ctx.beginPath();
         ctx.moveTo(meanX, pad.top + gH);
         ctx.lineTo(meanX, yAtX(mean));
-        ctx.strokeStyle = '#333333';
+        ctx.strokeStyle = themeValue('color-rule');
         ctx.lineWidth = 1;
         ctx.stroke();
         ctx.setLineDash([]);
-        ctx.fillStyle = '#888888';
-        ctx.font = '10px "Hanken Grotesk", Pretendard, sans-serif';
+        ctx.fillStyle = themeValue('color-muted');
+        ctx.font = '12px ' + themeValue('font-canvas');
         ctx.textAlign = 'center';
         ctx.fillText(`평균 ${formatCurrency(Math.round(mean))}`, meanX, pad.top + gH + 16);
 
-        // Tufte: 대표 개인연금 3개 마커 — 색 다양성 제거, 통일된 cream 톤 + 직접 라벨
+        // 대표 개인연금 마커의 제목이 국민연금 기준선과 겹치지 않도록 배치합니다.
         pensions.forEach(p => {
           const px = toX(p.totalReceiving);
           const py = yAtX(p.totalReceiving);
@@ -1757,56 +1539,63 @@
           ctx.beginPath();
           ctx.moveTo(px, pad.top + gH);
           ctx.lineTo(px, py);
-          ctx.strokeStyle = 'rgba(209, 197, 180, 0.4)';
+          ctx.strokeStyle = themeValue('color-muted');
           ctx.lineWidth = 1;
           ctx.stroke();
           ctx.setLineDash([]);
           // 점
           ctx.beginPath();
           ctx.arc(px, py, 3, 0, Math.PI * 2);
-          ctx.fillStyle = '#d1c5b4';
+          ctx.fillStyle = themeValue('color-ink');
           ctx.fill();
           // 라벨 (곡선 위, 단일 톤)
-          ctx.fillStyle = '#d1c5b4';
-          ctx.font = '10px "Hanken Grotesk", Pretendard, sans-serif';
+          ctx.fillStyle = themeValue('color-ink');
+          ctx.font = '12px ' + themeValue('font-canvas');
           ctx.textAlign = 'center';
-          ctx.fillText(p.productName, px, py - 10);
+          const halfLabel = ctx.measureText(p.productName).width / 2;
+          const offset = halfLabel + 5;
+          const labelX = px < npsX ? Math.min(px, npsX - offset) : Math.max(px, npsX + offset);
+          const safeX = Math.max(offset, Math.min(W - offset, labelX));
+          ctx.lineWidth = 4;
+          ctx.strokeStyle = themeValue('color-paper');
+          ctx.strokeText(p.productName, safeX, py - 10);
+          ctx.fillText(p.productName, safeX, py - 10);
         });
 
         // 국민연금 강조 — 단일 액센트(골드) 세로선 + 평문 라벨
-        const npsX = toX(npsTotal);
         ctx.beginPath();
         ctx.moveTo(npsX, pad.top + gH);
         ctx.lineTo(npsX, pad.top - 2);
-        ctx.strokeStyle = '#e9c176';
+        ctx.strokeStyle = themeValue('color-chart-mark');
         ctx.lineWidth = 2;
         ctx.stroke();
 
         // 상단 텍스트 라벨 (뱃지 배경 제거)
-        ctx.fillStyle = '#e9c176';
-        ctx.font = 'bold 12px "Hanken Grotesk", Pretendard, sans-serif';
+        ctx.fillStyle = themeValue('color-chart-mark');
+        ctx.font = 'bold 13px ' + themeValue('font-canvas');
         ctx.textAlign = 'center';
         ctx.fillText('국민연금', npsX, pad.top - 10);
 
         // 하단 금액
-        ctx.fillStyle = '#e9c176';
-        ctx.font = 'bold 12px "Hanken Grotesk", Pretendard, sans-serif';
+        ctx.fillStyle = themeValue('color-chart-mark');
+        ctx.font = 'bold 13px ' + themeValue('font-canvas');
         ctx.textAlign = 'center';
         ctx.fillText(formatCurrency(npsTotal), npsX, pad.top + gH + 32);
 
         // 순위 텍스트
         const topPct = ((betterCount / n) * 100).toFixed(1);
-        ctx.font = '10px "Hanken Grotesk", Pretendard, sans-serif';
-        ctx.fillStyle = '#888888';
+        ctx.font = '12px ' + themeValue('font-canvas');
+        ctx.fillStyle = themeValue('color-muted');
+        const rankX = Math.max(72, Math.min(W - 72, npsX));
         if (betterCount === 0) {
-          ctx.fillText(`전체 ${n}개 펀드 중 1위`, npsX, pad.top + gH + 46);
+          ctx.fillText(`국민연금 포함 ${(n + 1).toLocaleString('ko-KR')}개 중 1위`, rankX, pad.top + gH + 52);
         } else {
-          ctx.fillText(`상위 ${topPct}%의 펀드만 도달`, npsX, pad.top + gH + 46);
+          ctx.fillText(`상위 ${topPct}%의 펀드만 도달`, rankX, pad.top + gH + 52);
         }
 
         // 캡션
         const rank = betterCount + 1;
-        caption.textContent = `금감원 공시 연금저축펀드 ${n}개 상품의 세후 총수령액 분포 — 국민연금은 ${n + 1}개 중 ${rank}위`;
+        caption.textContent = `세후 총수령액 기준 · 국민연금 포함 ${(n + 1).toLocaleString('ko-KR')}개 중 국민연금 ${rank.toLocaleString('ko-KR')}위`;
       });
     }
 
@@ -1873,11 +1662,11 @@
         html += '<tr class="border-t border-divider-subtle">';
         html += `<td class="py-3 pr-4 whitespace-nowrap">` +
                 `<div class="font-label-caps text-label-caps text-on-surface">${grid.salaries[is].toLocaleString()}만</div>` +
-                `<div class="text-[11px] text-text-muted mt-0.5">월 ${grid.contribMan[is]}만 부담</div>` +
+                `<div class="text-xs text-text-muted mt-0.5">월 ${grid.contribMan[is]}만 부담</div>` +
                 `</td>`;
         grid.years.forEach((_, iy) => {
           const z = grid.z[is][iy];
-          const bg = `background:rgba(197,160,89,${opacityFor(z)});`;
+          const bg = `background:rgba(var(--color-chip),${opacityFor(z)});`;
           html += `<td class="text-right py-3 px-3 text-on-surface" style="${bg}">${formatBillionShort(z)}억</td>`;
         });
         html += '</tr>';
@@ -1892,7 +1681,7 @@
       const el = document.getElementById('assumptions-section');
       if (!el) return;
       if (el.tagName === 'DETAILS') el.open = true;
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      el.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
     }
 
     let revealObserver = null;
@@ -1952,10 +1741,60 @@
       if (ready) handleCalculate('url_params');
     }
 
+    // Draw one sector per year. The pension age comes from the calculator itself.
+    function renderAgeDial() {
+      const age = document.getElementById('currentAge').valueAsNumber;
+      const dial = document.getElementById('age-chart');
+      const description = document.getElementById('age-meaning');
+      const valid = Number.isInteger(age) && age >= 20 && age <= 59;
+      const end = valid ? getLegalPensionStartAge(getBirthYearFromAge(age)) : 65;
+      const angle = year => Math.PI * (1 - (year - 20) / (end - 20));
+      const point = (r, a) => [280 + r * Math.cos(a), 267 - r * Math.sin(a)];
+      const xy = (r, a) => point(r, a).map(x => x.toFixed(2)).join(' ');
+      const radial = (r, s, a, cls) => `<path class="${cls}" d="M${xy(r,a)} L${xy(s,a)}"/>`;
+      const fill = [], labels = [];
+      for (let year = 20; year < end; year++) {
+        const a = angle(year) - .005, b = angle(year + 1) + .005;
+        const strength = valid && year >= age ? Math.round((year-age) / (end-age) * 9) : -1;
+        fill.push(`<path class="season shade-${strength}" d="M${xy(140,a)} L${xy(222,a)} A222 222 0 0 1 ${xy(222,b)} L${xy(140,b)} A140 140 0 0 0 ${xy(140,a)}Z"/>`);
+      }
+      for (let year = 20; year <= end; year++) {
+        const a = angle(year);
+        const major = year % 5 === 0 || year === end;
+        const active = valid && age === year;
+        if (major || active) labels.push(radial(229,active?238:235,a,active?'hand':'age-tick'));
+        const close = valid && Math.abs(age-year)<4;
+        if (year===20 || year===end || active || (year%10===0 && !close && end-year>3)) {
+          const [x,y]=point(262,a);
+          const edge=year===20 || year===end;
+          if (year===20 && close && !active) continue;
+          const horizontal = Math.cos(a) * 9;
+          labels.push(`<text class="age-label ${active?'now':''}" x="${edge?(year===end?500:60):x+horizontal}" y="${edge?298:y+6}">${year}세</text>`);
+        }
+      }
+      if (valid) {
+        const a = angle(age);
+        const [x,y] = point(221,a);
+        labels.push(radial(128,226,a,'hand'), `<circle class="now-mark" cx="${x}" cy="${y}" r="6"/>`);
+      }
+      dial.querySelector('#age-scale').innerHTML = fill.join('');
+      dial.querySelector('#age-labels').innerHTML = labels.join('');
+      dial.querySelector('#age-years').textContent = valid ? end-age : '';
+      dial.querySelector('.until').textContent = valid ? '수령 시작까지' : '현재 나이';
+      dial.querySelector('.year-unit').textContent = valid ? '년' : '20~59세';
+      description.textContent = valid
+        ? `현재 ${age}세, 국민연금 수령 시작은 ${end}세, 앞으로 ${end-age}년 남았습니다.`
+        : '현재 나이를 만 20세부터 59세 사이로 입력하세요.';
+    }
+
     // 페이지 로드 시 초기화
     document.addEventListener('DOMContentLoaded', () => {
       initializeRevealAnimations();
       applyUrlParamsAndAutoCalculate();
+      const ageInput = document.getElementById('currentAge');
+      ageInput.addEventListener('input', renderAgeDial);
+      window.addEventListener('pageshow', renderAgeDial);
+      renderAgeDial();
 
       // GA4: 계산 근거 펼침 (신뢰·체류 신호) — 열릴 때만 전송
       const assumptionsEl = document.getElementById('assumptions-section');

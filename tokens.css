@@ -1,0 +1,57 @@
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.2rem; --text-xl: 1.44rem; --text-2xl: 1.728rem; --text-3xl: 2.074rem;
+  --text-display-s: 1.44rem; --text-display: 1.728rem; --text-section: 1.2rem; --text-title: 1rem; --text-lead: 1rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1248px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  --color-paper: #FAF6ED; --color-paper-2: #FFFCF6; --color-paper-3: #F2E8D6;
+  --color-ink: #2D211C; --color-ink-2: #504138; --color-muted: #706055; --color-rule: #D9CBB8;
+  --color-accent: #C53216; --color-accent-ink: #FFFBF4; --color-accent-hover: #AB260D;
+  --color-gold: #BB8747; --color-gold-2: #E6C483; --color-focus: #9D320A;
+  --color-deep: #AF3115; --color-field: #3B291D; --color-field-ink: #FAF6ED;
+  --color-field-muted: #E5D5C1; --color-field-rule: #786655; --color-field-edge: #998570; --color-field-tint: #5C4D40;
+  --color-chart: #CF4826; --color-chart-mark: #AB3319; --color-chart-other: #897560;
+  --color-chart-fill: #F2D8BC; --color-chip: 201, 94, 39;
+  --font-display: "Yeseva One", "Noto Serif KR", Georgia, serif;
+  --font-body: "Archivo", "Pretendard Variable", "Apple SD Gothic Neo", sans-serif;
+  --font-outlier: var(--font-display); --font-canvas: "Archivo", "Pretendard Variable", sans-serif;
+  --display-weight: 700; --tracking-display:-.045em;
+  --radius-card: 0; --radius-pill: 999px; --rule-hair: 1px; --rule-bar: 2px;
+  --shadow-card: 6px 6px 0 var(--color-paper-3);
+  --mast-height: 84px; --text-main:3rem; --text-input:2.25rem; --text-rank:3rem;
+  --space-box: 32px; --space-unit:20px; --space-side:var(--gutter);
+}
+
+
+:root {
+  --utility-paper: var(--color-paper-2);
+  --utility-ring: rgb(59 130 246 / 0.5);
+  --utility-edge: var(--color-rule);
+  --utility-clear: transparent;
+  --font-code: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --utility-hint: var(--color-muted);
+  --utility-inset-6: 0.375rem;
+  --utility-inset-48: 3rem;
+  --utility-inset-32: 2rem;
+  --utility-inset-20: 1.25rem;
+  --utility-inset-28: 1.75rem;
+  --utility-inset-80: 80px;
+}
+/* Dial scale */
+:root {
+  --color-season-0: #AC2B18;
+  --color-season-1: #BB3017;
+  --color-season-2: #C93918;
+  --color-season-3: #D5481D;
+  --color-season-4: #DD5524;
+  --color-season-5: #E4662C;
+  --color-season-6: #EA7739;
+  --color-season-7: #ED8947;
+  --color-season-8: #F09A5B;
+  --color-season-9: #F3AB70;
+}

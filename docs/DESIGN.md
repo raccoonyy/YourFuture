@@ -1,180 +1,64 @@
 ---
-name: Modern Sovereign
+name: Solstice
 colors:
-  surface: '#121414'
-  surface-dim: '#121414'
-  surface-bright: '#37393a'
-  surface-container-lowest: '#0c0f0f'
-  surface-container-low: '#1a1c1c'
-  surface-container: '#1e2020'
-  surface-container-high: '#282a2b'
-  surface-container-highest: '#333535'
-  on-surface: '#e2e2e2'
-  on-surface-variant: '#d1c5b4'
-  inverse-surface: '#e2e2e2'
-  inverse-on-surface: '#2f3131'
-  outline: '#9a8f80'
-  outline-variant: '#4e4639'
-  surface-tint: '#e9c176'
-  primary: '#e9c176'
-  on-primary: '#412d00'
-  primary-container: '#c5a059'
-  on-primary-container: '#4e3700'
-  inverse-primary: '#775a19'
-  secondary: '#c8c6c5'
-  on-secondary: '#313030'
-  secondary-container: '#474746'
-  on-secondary-container: '#b7b5b4'
-  tertiary: '#c8c6c5'
-  on-tertiary: '#303030'
-  tertiary-container: '#a7a5a5'
-  on-tertiary-container: '#3b3b3b'
-  error: '#ffb4ab'
-  on-error: '#690005'
-  error-container: '#93000a'
-  on-error-container: '#ffdad6'
-  primary-fixed: '#ffdea5'
-  primary-fixed-dim: '#e9c176'
-  on-primary-fixed: '#261900'
-  on-primary-fixed-variant: '#5d4201'
-  secondary-fixed: '#e5e2e1'
-  secondary-fixed-dim: '#c8c6c5'
-  on-secondary-fixed: '#1c1b1b'
-  on-secondary-fixed-variant: '#474746'
-  tertiary-fixed: '#e4e2e1'
-  tertiary-fixed-dim: '#c8c6c5'
-  on-tertiary-fixed: '#1b1c1c'
-  on-tertiary-fixed-variant: '#474746'
-  background: '#121414'
-  on-background: '#e2e2e2'
-  surface-variant: '#333535'
-  canvas: '#141414'
-  muted-gold: '#9D6B22'
-  divider-subtle: '#333333'
-  text-muted: '#888888'
+  surface: '#FAF6ED'
+  surface-bright: '#FFFCF6'
+  surface-variant: '#F2E8D6'
+  on-surface: '#2D211C'
+  on-surface-variant: '#504138'
+  text-muted: '#706055'
+  divider-subtle: '#D9CBB8'
+  primary: '#C53216'
+  on-primary: '#FFFBF4'
+  primary-hover: '#AB260D'
+  inverse-surface: '#3B291D'
+  inverse-on-surface: '#FAF6ED'
+  focus: '#9D320A'
 typography:
   display-lg:
-    fontFamily: Libre Caslon Text
+    fontFamily: Yeseva One, Noto Serif KR
     fontSize: 48px
-    fontWeight: '700'
-    lineHeight: '1.2'
-  display-lg-mobile:
-    fontFamily: Libre Caslon Text
-    fontSize: 32px
-    fontWeight: '700'
-    lineHeight: '1.2'
-  headline-md:
-    fontFamily: Libre Caslon Text
-    fontSize: 28px
-    fontWeight: '600'
     lineHeight: '1.3'
-  headline-sm:
-    fontFamily: Libre Caslon Text
-    fontSize: 20px
-    fontWeight: '600'
-    lineHeight: '1.4'
-  body-lg:
-    fontFamily: Hanken Grotesk
-    fontSize: 18px
-    fontWeight: '400'
-    lineHeight: '1.6'
-  body-md:
-    fontFamily: Hanken Grotesk
-    fontSize: 16px
-    fontWeight: '400'
-    lineHeight: '1.6'
-  label-caps:
-    fontFamily: Hanken Grotesk
-    fontSize: 12px
-    fontWeight: '600'
-    lineHeight: '1.0'
-    letterSpacing: 0.1em
-  data-lg:
-    fontFamily: Hanken Grotesk
+  display-lg-mobile:
+    fontFamily: Yeseva One, Noto Serif KR
     fontSize: 32px
-    fontWeight: '500'
-    lineHeight: '1.1'
+  body-md:
+    fontFamily: Archivo, Pretendard Variable
+    fontSize: 16px
+    lineHeight: '1.65'
   caption:
-    fontFamily: Hanken Grotesk
-    fontSize: 13px
-    fontWeight: '400'
-    lineHeight: '1.5'
+    fontFamily: Archivo, Pretendard Variable
+    fontSize: 14px
 spacing:
   unit: 4px
-  gutter: 32px
-  margin-mobile: 20px
+  max-width: 1248px
   margin-desktop: 64px
-  section-gap: 80px
+  margin-tablet: 24px
+  margin-mobile: 16px
 ---
 
-## Brand & Style
+# Your Future 디자인 가이드
 
-The design system embodies a **Trustworthy, Premium, and Editorial** personality. It is designed for high-end financial analysis where data density must be balanced with sophisticated aesthetics. The target audience expects precision, authority, and a sense of exclusive insight.
+## 공통 화면
 
-The visual style is a blend of **Minimalism** and **High-Contrast Typography**, drawing inspiration from modern broadsheet newspapers and luxury investment portfolios. The aesthetic avoids "app-like" playfulness in favor of a structured, information-heavy environment that feels like a physical financial report. Key traits include:
-- **Atmospheric Dark Mode:** A deep, near-black canvas that provides a prestigious backdrop for gold accents.
-- **Editorial Grids:** A heavy reliance on typographic alignment and thin dividers rather than cards or containers.
-- **Data-Driven Elegance:** Using high-end serif typefaces to lend gravity to numerical insights.
+상단 메뉴의 순서는 계산기, 연금 가이드, 계산 근거, 업데이트로 통일한다.
+현재 페이지 링크에 `aria-current="page"`를 지정해 글자색과 밑줄로 위치를 표시한다.
+화면 너비가 44rem 이하일 때는 로고 아래에 네 메뉴를 한 줄로 배치한다.
 
-## Colors
+크림색 바탕에 짙은 갈색 본문을 배치하고 주홍색으로 주요 행동과 비교할 수치를 강조한다.
+숫자는 고정 폭 숫자 글리프를 사용하고 금액과 단위는 함께 표시한다.
+버튼과 링크에는 키보드 초점 표시를 유지한다. 동작 줄이기 설정을 따른다.
 
-The palette is anchored by **Dark Charcoal** and **Muted Gold**, creating a high-contrast, premium environment. 
+## 화면별 구성
 
-- **Primary (Muted Gold):** Reserved for primary calls to action, highlights, and critical data points. It signifies value and "wealth."
-- **Secondary (Dark Charcoal):** The foundation of the UI, used for the main background and subtle surface layering.
-- **Neutral:** A range of off-whites and grays used for text legibility, ensuring data is easy to parse against the dark background.
-- **Functional Use:** Use the `canvas` color for the deep background and `divider-subtle` for the thin hairline rules that define the grid. Avoid using pure black (#000000) to maintain a soft, ink-like quality.
+- 계산기에서 반원 눈금은 현재 나이부터 연금 수령 시작까지 남은 기간을 나타낸다. 수령 나이와 남은 기간은 계산기와 같은 함수로 구한다. 좁은 화면에서는 눈금 아래에 입력란과 계산 버튼을 배치한다.
+- 연금 가이드에서 기금 적립금과 누적 운용수익금을 구분한다. 막대그래프의 연도별 수치는 연도 선택과 표에서도 확인할 수 있다.
+- 계산 근거에서 산식과 적용 기준을 짙은 갈색 영역에 묶고, 가정별 설명과 원자료 링크를 이어서 배치한다.
+- 업데이트에서 변경 전후 수치와 계산 반영 여부를 먼저 보여준다. 상세 기준과 원자료는 접어 두고, 넓은 소득표는 표 영역 안에서 가로로 스크롤한다.
 
-## Typography
+## 스타일 파일
 
-This system uses a traditional "Editorial Contrast" pairing. **Libre Caslon Text** provides an authoritative, historical weight to headings, while **Hanken Grotesk** offers a sharp, modern clarity for data and UI controls.
-
-- **Scale:** Maintain a conservative scale to preserve the "high-density" financial look. 
-- **Hierarchy:** Use `label-caps` for field labels and small metadata. Use `data-lg` for large numeric outputs (e.g., pension amounts) to ensure the numbers feel precise and modern.
-- **Styling:** Headings should never be excessively large; the prestige comes from whitespace and font choice, not scale.
-
-## Layout & Spacing
-
-The layout is built on a **typographic grid** rather than a card-based one. Structure is created through alignment and thin dividers.
-
-- **Grid Model:** Use a 12-column fluid grid for desktop with wide gutters (32px).
-- **Dividers:** Use 1px borders (#333333) to separate major sections horizontally and columns vertically. 
-- **Whitespace:** Prioritize vertical "breathing room" between sections (80px+) to allow the eye to rest between complex data sets.
-- **Responsive Behavior:** On mobile, columns stack vertically, and horizontal dividers become the primary method of separation. Margins reduce to 20px.
-
-## Elevation & Depth
-
-To maintain the editorial, "flat paper" feel, this design system **avoids drop shadows and depth effects.**
-
-- **Tonal Layering:** Depth is communicated through color alone. Secondary surfaces use a slightly lighter charcoal (#2A2A2A) than the base canvas.
-- **Flat UI:** Elements like buttons and inputs sit flush with the grid.
-- **Overlays:** If a modal or dropdown is required, use a solid border (#C5A059) to define its edge rather than a shadow, keeping the look crisp and architectural.
-
-## Shapes
-
-The shape language is strictly **Sharp and Linear**.
-
-- **Corners:** 0px radius for all elements, including buttons, inputs, and dividers. This reinforces the professional, "engineered" tone of the tool.
-- **Slight Softening (Optional):** If requested for specific interactive elements, a maximum of 2px (`rounded-sm`) may be used to avoid a "harsh" digital feel, but sharp corners remain the primary standard.
-
-## Components
-
-### Buttons
-- **Primary:** Solid Muted Gold (#C5A059) with Dark Charcoal text. Sharp edges. No shadow.
-- **Secondary:** Transparent background with a 1px Gold border.
-- **Typography:** Use `label-caps` for button text to maintain a structured look.
-
-### Input Fields
-- **Styling:** Bottom border only (1px, #C5A059 or #333333 depending on state). No background fill.
-- **Labels:** Small, uppercase labels positioned above the input.
-- **Active State:** Border transitions to a brighter gold when focused.
-
-### Dividers
-- **Horizontal:** 1px hairline rules used to separate sections.
-- **Vertical:** Used sparingly to separate columns in data tables.
-
-### Data Chips
-- Small, sharp-edged boxes with a 1px border. Used for tags like "세후 기준" (After-tax).
-
-### Cards (Implicit)
-- Do not use boxed containers. Instead, group related information using a header and a horizontal divider at the top and bottom.
+`assets/fonts.css`와 `utilities.css` 다음에 `workspace.css`를 불러오고 마지막으로 페이지 이름과 같은 CSS 파일을 연결한다.
+`workspace.css`는 공통 색상과 크기를 정의한 `tokens.css`와 기본 요소 스타일인 `base.css`를 가져온다.
+서체 파일과 사용 허가 문서는 `assets/fonts/`에 있다.
+공유 이미지 `docs/preview.png`는 1200 × 630 화면에서 계산기를 처음 열었을 때의 모습이다.
